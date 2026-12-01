@@ -1,0 +1,2011 @@
+
+<!doctype html>
+
+<!--
+  ==================================================
+  FIDES BENEFÍCIOS — PÁGINA INICIAL
+  Arquivo: index.html
+
+  COMO EDITAR:
+  - Use Ctrl + F para localizar as seções.
+  - Os textos estão com acentos normais.
+  - Página de seguros: seguros.html
+  - Estilos: css/style.css
+  - JavaScript: js/main.js
+  ==================================================
+-->
+
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071e47">
+
+  <meta
+    name="description"
+    content="Fides Benefícios: telemedicina 24h, consultas, exames, apoio psicológico e benefícios para você e sua família. Conheça os planos Fides Saúde."
+  >
+
+  <meta property="og:title" content="Fides Benefícios | Cuidar de você pode ser mais simples">
+  <meta property="og:description" content="Telemedicina 24h e benefícios de saúde para você e sua família.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://fidesbeneficios.com.br/">
+
+  <link rel="canonical" href="https://fidesbeneficios.com.br/">
+
+  <title>Fides Benefícios | Cuidar de você pode ser mais simples</title>
+
+  <!-- FONTES -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- BOOTSTRAP -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+  <!-- CSS DA FIDES -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <a class="skip-link" href="#conteudo">
+    Pular para o conteúdo
+  </a>
+
+  <!-- ==========================================
+       ÍCONES VETORIAIS DO SITE
+       ========================================== -->
+
+  <svg
+    aria-hidden="true"
+    width="0"
+    height="0"
+    class="svg-defs"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path d="M5 12h14m-7-7 7 7-7 7"/>
+    </symbol>
+
+    <symbol id="i-arrow-up" viewBox="0 0 24 24">
+      <path d="M12 19V5m-7 7 7-7 7 7"/>
+    </symbol>
+
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="m5 12 4.5 4.5L19 7"/>
+    </symbol>
+
+    <symbol id="i-spark" viewBox="0 0 24 24">
+      <path d="m12 2 2.8 7.2L22 12l-7.2 2.8L12 22l-2.8-7.2L2 12l7.2-2.8z"/>
+    </symbol>
+
+    <symbol id="i-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M12 7v5l3.5 2"/>
+    </symbol>
+
+    <symbol id="i-heart" viewBox="0 0 24 24">
+      <path d="M20.4 5.8a5.6 5.6 0 0 0-7.9 0L12 6.3l-.5-.5a5.6 5.6 0 0 0-7.9 7.9L12 22l8.4-8.3a5.6 5.6 0 0 0 0-7.9z"/>
+    </symbol>
+
+    <symbol id="i-shield" viewBox="0 0 24 24">
+      <path d="M12 2 20 6v5c0 5.5-3.5 8.5-8 11-4.5-2.5-8-5.5-8-11V6z"/>
+      <path d="m8.5 12 2.4 2.4 4.6-4.8"/>
+    </symbol>
+
+    <symbol id="i-video" viewBox="0 0 24 24">
+      <rect x="2.5" y="5" width="13.5" height="14" rx="3"/>
+      <path d="m16 10 5.5-3v10l-5.5-3"/>
+    </symbol>
+
+    <symbol id="i-users" viewBox="0 0 24 24">
+      <circle cx="8.5" cy="8.5" r="3.2"/>
+      <path d="M2 20v-2a6.5 6.5 0 0 1 13 0v2zM17.5 5.5a3 3 0 0 1 0 6m1.2 2a5.8 5.8 0 0 1 3.3 5.3V20h-4"/>
+    </symbol>
+
+    <symbol id="i-map" viewBox="0 0 24 24">
+      <path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/>
+    </symbol>
+
+    <symbol id="i-smile" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M8 14.5c2.2 2.6 5.8 2.6 8 0M8.5 9.5h.1m6.9 0h.1"/>
+    </symbol>
+
+    <symbol id="i-phone" viewBox="0 0 24 24">
+      <path d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm3 16h4"/>
+    </symbol>
+
+    <symbol id="i-building" viewBox="0 0 24 24">
+      <rect x="4" y="3" width="16" height="18" rx="2"/>
+      <path d="M9 21v-5h6v5M8 7h2m4 0h2M8 11h2m4 0h2"/>
+    </symbol>
+
+    <symbol id="i-chevron" viewBox="0 0 24 24">
+      <path d="m6 9 6 6 6-6"/>
+    </symbol>
+
+    <symbol id="i-whatsapp" viewBox="0 0 24 24">
+      <path d="M20.1 12A8.1 8.1 0 0 1 8.2 19.1L3 20.5l1.4-5A8.1 8.1 0 1 1 20.1 12z"/>
+      <path d="M8.2 8.5c-.5 2.2 3.3 6.2 5.7 6.8.7.2 1.4-.4 1.8-1.2l-1.7-1-1 1c-1.4-.6-2.4-1.6-3-3l1-1-1-1.7c-.7-.4-1.4-.5-1.8.1z"/>
+    </symbol>
+
+  </svg>
+
+ 
+<!-- ==========================================
+     CABEÇALHO PRINCIPAL - FIDES BENEFÍCIOS
+     ========================================== -->
+
+<header class="site-header" id="topo">
+
+  <div class="container header-inner">
+
+    <!-- LOGO DA FIDES -->
+    <a
+      class="brand"
+      href="#topo"
+      aria-label="Fides Benefícios - início"
+    >
+      <img
+        class="brand-img"
+        src="imagens/Logo-Fides-Beneficios-white.png"
+        alt="Fides Benefícios"
+        width="141"
+        height="78"
+      >
+
+      <span class="brand-fallback" aria-hidden="true">
+        <strong>fides</strong>
+        <small>Benefícios</small>
+      </span>
+    </a>
+
+
+    <!-- ======================================
+         NAVEGAÇÃO DESKTOP
+         ====================================== -->
+
+    <nav class="desktop-nav" aria-label="Navegação principal">
+
+      <a href="#como-funciona">Como funciona</a>
+
+      <a href="#planos">Nossos planos</a>
+
+      <a href="#beneficios">Benefícios</a>
+
+      <span class="nav-divider" aria-hidden="true"></span>
+
+      <!-- EMPRESAS -->
+      <a href="empresas.html">
+        Para empresas
+      </a>
+
+      <!-- SEGUROS -->
+      <a class="nav-insurance" href="seguros.html">
+        <svg class="icon">
+          <use href="#i-shield"/>
+        </svg>
+        Seguros
+      </a>
+
+    </nav>
+
+
+    <!-- ======================================
+         BOTÃO 1 - ÁREA DO CLIENTE
+         ====================================== -->
+
+    <a
+      class="header-cta header-client-cta"
+      href="https://fidesbeneficios.com.br/AreaDoCliente/"
+    >
+      Área do cliente
+    </a>
+
+
+    <!-- ======================================
+         BOTÃO 2 - QUERO CADASTRAR
+         ====================================== -->
+
+    <a
+      class="header-cta"
+      href="https://fidesbeneficios.com.br/cadastrar.html"
+    >
+      Quero cadastrar
+
+      <svg class="icon">
+        <use href="#i-arrow"/>
+      </svg>
+    </a>
+
+
+    <!-- ======================================
+         BOTÃO HAMBÚRGUER - CELULAR
+         ====================================== -->
+
+    <button
+      class="menu-toggle"
+      type="button"
+      aria-controls="mobile-menu"
+      aria-expanded="false"
+      aria-label="Abrir menu"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+  </div>
+
+
+  <!-- ========================================
+       MENU EXCLUSIVO PARA CELULARES
+       ======================================== -->
+
+  <nav
+    class="mobile-menu"
+    id="mobile-menu"
+    aria-label="Menu mobile"
+    hidden
+  >
+
+    <a href="#como-funciona">
+      Como funciona
+    </a>
+
+    <a href="#planos">
+      Nossos planos
+    </a>
+
+    <a href="#beneficios">
+      Benefícios
+    </a>
+
+    <a href="empresas.html">
+      Para empresas
+    </a>
+
+    <a href="seguros.html">
+      Seguros
+    </a>
+
+
+    <!-- ÁREA DO CLIENTE - MOBILE -->
+    <a
+      class="mobile-menu-cta mobile-client-cta"
+      href="https://fidesbeneficios.com.br/AreaDoCliente/"
+    >
+      Área do cliente
+    </a>
+
+
+    <!-- QUERO CADASTRAR - MOBILE -->
+    <a
+      class="mobile-menu-cta"
+      href="https://fidesbeneficios.com.br/cadastrar.html"
+    >
+      Quero cadastrar
+
+      <svg class="icon">
+        <use href="#i-arrow"/>
+      </svg>
+    </a>
+
+  </nav>
+
+</header>
+
+<!-- FIM DO CABEÇALHO -->
+
+
+  <!-- ==========================================
+       INÍCIO DO CONTEÚDO PRINCIPAL
+       ========================================== -->
+
+  <main id="conteudo">
+
+    <!-- ========================================
+         01. APRESENTAÇÃO PRINCIPAL
+         ======================================== -->
+
+    
+<!-- ==========================================
+     01. CARROSSEL PRINCIPAL DA FIDES
+     ========================================== -->
+
+<section
+  class="fides-carousel-section"
+  aria-label="Conheça as soluções da Fides Benefícios"
+>
+
+  <div
+    id="fides-hero-carousel"
+    class="carousel slide carousel-fade fides-carousel"
+    data-bs-ride="carousel"
+    data-bs-interval="7000"
+    data-bs-pause="hover"
+    data-bs-touch="true"
+  >
+
+    <!-- ======================================
+         BANNER 01 - FIDES BENEFÍCIOS
+         ====================================== -->
+
+    <div class="carousel-inner">
+
+      <div
+        class="carousel-item active fides-slide"
+        style="--slide-image: url('../imagens/banner-beneficios.png');"
+        data-bs-interval="3000"
+      >
+
+        <div class="container fides-slide-content">
+
+          <div class="fides-slide-copy">
+
+            <!-- IDENTIFICAÇÃO -->
+            <span class="fides-slide-tag">
+              <span class="fides-slide-dot"></span>
+              FIDES BENEFÍCIOS
+            </span>
+
+            <!-- TÍTULO -->
+            <h1>
+              Cuidar de você pode ser
+              <span>mais simples.</span>
+            </h1>
+
+            <!-- DESCRIÇÃO -->
+            <p>
+              Telemedicina 24h, consultas, exames
+              e benefícios para você e sua família.
+              Mais praticidade para cuidar
+              de quem realmente importa.
+            </p>
+
+            <!-- BOTÕES -->
+            <div class="fides-slide-actions">
+
+              <a
+                href="#planos"
+                class="btn-primary-fides"
+              >
+                Conhecer os planos
+
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-arrow"/>
+                </svg>
+              </a>
+
+              <a
+                href="#como-funciona"
+                class="btn-text-light"
+              >
+                Como funciona
+
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-arrow"/>
+                </svg>
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- ======================================
+           BANNER 02 - FIDES SEGUROS
+           ====================================== -->
+
+      <div
+        class="carousel-item fides-slide"
+        style="--slide-image: url('../imagens/banner-seguros.png');"
+        data-bs-interval="3000"
+      >
+
+        <div class="container fides-slide-content">
+
+          <div class="fides-slide-copy">
+
+            <!-- IDENTIFICAÇÃO -->
+            <span class="fides-slide-tag">
+              <span class="fides-slide-dot"></span>
+              FIDES SEGUROS
+            </span>
+
+            <!-- TÍTULO -->
+            <h2>
+              Proteja o que realmente
+              <span>importa.</span>
+            </h2>
+
+            <!-- DESCRIÇÃO -->
+            <p>
+              Soluções em seguros para sua vida,
+              sua família, sua renda e seu patrimônio.
+              Encontre a proteção que combina
+              com o seu momento.
+            </p>
+
+            <!-- BOTÕES -->
+            <div class="fides-slide-actions">
+
+              <a
+                href="seguros.html"
+                class="btn-primary-fides"
+              >
+                Conhecer os seguros
+
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-arrow"/>
+                </svg>
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- ======================================
+           BANNER 03 - FIDES EMPRESAS
+           ====================================== -->
+
+      <div
+        class="carousel-item fides-slide"
+        style="--slide-image: url('../imagens/banner-empresas.png');"
+        data-bs-interval="3000"
+      >
+
+        <div class="container fides-slide-content">
+
+          <div class="fides-slide-copy">
+
+            <!-- IDENTIFICAÇÃO -->
+            <span class="fides-slide-tag">
+              <span class="fides-slide-dot"></span>
+              FIDES PARA EMPRESAS
+            </span>
+
+            <!-- TÍTULO -->
+            <h2>
+              Sua equipe merece
+              <span>mais cuidado.</span>
+            </h2>
+
+            <!-- DESCRIÇÃO -->
+            <p>
+              Soluções em saúde, benefícios
+              e bem-estar para empresas
+              que valorizam suas pessoas.
+              Cuidar da equipe também é investir no futuro.
+            </p>
+
+            <!-- BOTÕES -->
+            <div class="fides-slide-actions">
+
+              <a
+                href="empresas.html"
+                class="btn-primary-fides"
+              >
+                Soluções para empresas
+
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-arrow"/>
+                </svg>
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- ======================================
+         INDICADORES DO CARROSSEL
+         ====================================== -->
+
+    <div class="carousel-indicators fides-carousel-indicators">
+
+      <button
+        type="button"
+        data-bs-target="#fides-hero-carousel"
+        data-bs-slide-to="0"
+        class="active"
+        aria-current="true"
+        aria-label="Fides Benefícios"
+      ></button>
+
+      <button
+        type="button"
+        data-bs-target="#fides-hero-carousel"
+        data-bs-slide-to="1"
+        aria-label="Fides Seguros"
+      ></button>
+
+      <button
+        type="button"
+        data-bs-target="#fides-hero-carousel"
+        data-bs-slide-to="2"
+        aria-label="Fides Empresas"
+      ></button>
+
+    </div>
+
+
+    <!-- ======================================
+         SETA PARA O BANNER ANTERIOR
+         ====================================== -->
+
+    <button
+      class="carousel-control-prev fides-carousel-control"
+      type="button"
+      data-bs-target="#fides-hero-carousel"
+      data-bs-slide="prev"
+      aria-label="Banner anterior"
+    >
+      <span
+        class="carousel-control-prev-icon"
+        aria-hidden="true"
+      ></span>
+    </button>
+
+
+    <!-- ======================================
+         SETA PARA O PRÓXIMO BANNER
+         ====================================== -->
+
+    <button
+      class="carousel-control-next fides-carousel-control"
+      type="button"
+      data-bs-target="#fides-hero-carousel"
+      data-bs-slide="next"
+      aria-label="Próximo banner"
+    >
+      <span
+        class="carousel-control-next-icon"
+        aria-hidden="true"
+      ></span>
+    </button>
+
+  </div>
+
+</section>
+
+<!-- FIM DO CARROSSEL PRINCIPAL -->
+
+
+<!-- FIM DA TARJA PARA EMPRESAS -->
+
+
+    <!-- ========================================
+         02. DIFERENCIAIS DA FIDES
+         ======================================== -->
+
+    <section
+      class="proof-strip"
+      aria-label="Principais diferenciais"
+    >
+
+      <div class="container proof-grid">
+
+        <div class="proof-item">
+
+          <span class="proof-icon">
+            <svg class="icon">
+              <use href="#i-clock"/>
+            </svg>
+          </span>
+
+          <span>
+            <strong>Telemedicina 24h</strong>
+            <small>Apoio quando você precisa</small>
+          </span>
+
+        </div>
+
+        <div class="proof-item">
+
+          <span class="proof-icon">
+            <svg class="icon">
+              <use href="#i-users"/>
+            </svg>
+          </span>
+
+          <span>
+            <strong>Até 4 dependentes</strong>
+            <small>Conforme condições do plano</small>
+          </span>
+
+        </div>
+
+        <div class="proof-item">
+
+          <span class="proof-icon">
+            <svg class="icon">
+              <use href="#i-map"/>
+            </svg>
+          </span>
+
+          <span>
+            <strong>Rede nacional</strong>
+            <small>Consultas, exames e laboratórios</small>
+          </span>
+
+        </div>
+
+        <div class="proof-item">
+
+          <span class="proof-icon">
+            <svg class="icon">
+              <use href="#i-heart"/>
+            </svg>
+          </span>
+
+          <span>
+            <strong>Mais de 22 especialidades</strong>
+            <small>Nos planos Plus e Total</small>
+          </span>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==========================================
+     TARJA - FIDES PARA EMPRESAS
+     ========================================== -->
+
+<section class="fides-b2b-strip" aria-label="Fides para Empresas">
+
+  <div class="container">
+
+    <div class="fides-b2b-banner">
+
+      <!-- ÍCONE DA EMPRESA -->
+      <div class="fides-b2b-icon">
+
+        <svg class="icon" aria-hidden="true">
+          <use href="#i-building"/>
+        </svg>
+
+      </div>
+
+      <!-- TEXTO DA TARJA -->
+      <div class="fides-b2b-text">
+
+        <span class="fides-b2b-label">
+          FIDES PARA EMPRESAS
+        </span>
+
+        <h2>
+          É empresa? A Fides também cuida da sua equipe.
+        </h2>
+
+        <p>
+          Soluções em saúde e benefícios para colaboradores,
+          com atenção ao bem-estar no trabalho e apoio a
+          iniciativas relacionadas à NR-1.
+        </p>
+
+      </div>
+
+      <!-- BOTÃO PARA EMPRESAS -->
+      <a
+        class="fides-b2b-button"
+        href="empresas.html"
+      >
+
+        Conhecer soluções
+
+        <svg class="icon" aria-hidden="true">
+          <use href="#i-arrow"/>
+        </svg>
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+    <!-- ========================================
+         03. VANTAGENS PARA A FAMÍLIA
+         ======================================== -->
+
+    <section class="section-pad" id="vantagens">
+
+      <div class="container story-grid">
+
+        <div class="story-intro">
+
+          <span class="eyebrow eyebrow-dark">
+            A SAÚDE NÃO PODE ESPERAR
+          </span>
+
+          <h2>
+            Quando você precisa de cuidado,
+            <span class="accent-text">
+              precisa de solução.
+            </span>
+          </h2>
+
+          <p>
+            A espera por atendimento e os custos da saúde
+            pesam na rotina. Ninguém deveria ter de escolher
+            entre se cuidar e caber no orçamento.
+          </p>
+
+          <a class="inline-link" href="#planos">
+            Veja como a Fides ajuda
+            <svg class="icon">
+              <use href="#i-arrow"/>
+            </svg>
+          </a>
+
+        </div>
+
+        <div class="story-cards">
+
+          <!-- CARD DE TELEMEDICINA -->
+          <article class="story-card story-card-main">
+
+            <span class="little-tag">
+              O QUE MUDA NA PRÁTICA
+            </span>
+
+            <div class="icon-tile">
+              <svg class="icon">
+                <use href="#i-video"/>
+              </svg>
+            </div>
+
+            <h3>
+              Atendimento que acompanha o seu ritmo.
+            </h3>
+
+            <p>
+              Clínico Geral e Pediatria online,
+              além de outras especialidades em planos selecionados.
+            </p>
+
+          </article>
+
+          <!-- CARD DA REDE CREDENCIADA -->
+          <article class="story-card story-card-accent">
+
+            <div class="icon-tile">
+              <svg class="icon">
+                <use href="#i-map"/>
+              </svg>
+            </div>
+
+            <h3>
+              Mais caminhos para se cuidar.
+            </h3>
+
+            <p>
+              Rede credenciada de consultas presenciais
+              e exames com condições especiais.
+            </p>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ========================================
+         04. COMO FUNCIONA
+         ======================================== -->
+
+    <section
+      class="section-pad section-soft"
+      id="como-funciona"
+    >
+
+      <div class="container">
+
+        <div class="section-heading centered">
+
+          <span class="eyebrow eyebrow-dark">
+            SIMPLES, PRÁTICO E CONFIÁVEL
+          </span>
+
+          <h2>
+            Seu cuidado começa em
+            <span class="accent-text">3 passos.</span>
+          </h2>
+
+          <p>
+            Um caminho direto para você contratar
+            e começar a aproveitar os benefícios da Fides.
+          </p>
+
+        </div>
+
+        <div class="steps-grid">
+
+          <!-- PASSO 1 -->
+          <article class="step-card">
+
+            <span class="step-number">01</span>
+
+            <span class="step-icon">
+              <svg class="icon">
+                <use href="#i-heart"/>
+              </svg>
+            </span>
+
+            <h3>Escolha seu plano</h3>
+
+            <p>
+              Compare as opções e descubra qual faz
+              mais sentido para você e sua família.
+            </p>
+
+          </article>
+
+          <!-- PASSO 2 -->
+          <article class="step-card">
+
+            <span class="step-number">02</span>
+
+            <span class="step-icon">
+              <svg class="icon">
+                <use href="#i-phone"/>
+              </svg>
+            </span>
+
+            <h3>Contrate com facilidade</h3>
+
+            <p>
+              Faça seu cadastro e receba as orientações
+              para concluir a contratação.
+            </p>
+
+          </article>
+
+          <!-- PASSO 3 -->
+          <article class="step-card">
+
+            <span class="step-number">03</span>
+
+            <span class="step-icon">
+              <svg class="icon">
+                <use href="#i-check"/>
+              </svg>
+            </span>
+
+            <h3>Aproveite os benefícios</h3>
+
+            <p>
+              Após a aprovação e conforme as regras do plano,
+              comece a usar os serviços disponíveis.
+            </p>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ========================================
+         05. PLANOS FIDES SAÚDE
+         ======================================== -->
+
+    <section
+      class="section-pad plans-section"
+      id="planos"
+    >
+
+      <div class="container">
+
+        <div class="section-heading centered">
+
+          <span class="eyebrow eyebrow-dark">
+            PLANOS FIDES SAÚDE
+          </span>
+
+          <h2>
+            O plano certo para
+            <span class="accent-text">
+              o seu momento.
+            </span>
+          </h2>
+
+          <p>
+            Opções com benefícios essenciais,
+            mais especialidades e odontologia.
+            Compare e escolha.
+          </p>
+
+        </div>
+
+        <div class="plan-grid">
+
+          <!-- ==================================
+               PLANO FIDES SAÚDE ESSENCIAL
+               ================================== -->
+
+          <article class="plan-card">
+
+            <div class="plan-header">
+
+              <span class="plan-eyebrow">
+                CUIDADO ESSENCIAL
+              </span>
+
+              <h3>
+                Fides Saúde<br>
+                Essencial
+              </h3>
+
+              <p>
+                Praticidade e cuidado para o dia a dia.
+              </p>
+
+            </div>
+
+            <!-- PREÇO DO ESSENCIAL -->
+            <div class="plan-price">
+              <span>A partir de</span>
+              <strong><small>R$</small> 59,90</strong>
+              <span>/ mês</span>
+            </div>
+
+            <!-- BOTÃO DO ESSENCIAL -->
+            <a
+              class="btn-plan btn-plan-outline"
+              href="https://fidesbeneficios.com.br/cadastrar.html"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Quero o Essencial
+              <svg class="icon">
+                <use href="#i-arrow"/>
+              </svg>
+            </a>
+
+            <div class="plan-rule"></div>
+
+            <p class="plan-includes">
+              O que está incluso
+            </p>
+
+            <!-- BENEFÍCIOS DO ESSENCIAL -->
+            <ul class="plan-features">
+
+              <li><svg class="icon"><use href="#i-check"/></svg> Telemedicina familiar: Clínico Geral e Pediatra</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Rede nacional de consultas presenciais</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Rede nacional de exames e laboratórios</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Seguro de vida</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Telepsicologia e assistência funeral</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Clube de assistências</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Clube de vantagens e descontos</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Clube de viagens</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Descontos em medicamentos</li>
+
+            </ul>
+
+          </article>
+
+          <!-- ==================================
+               PLANO FIDES SAÚDE PLUS
+               ================================== -->
+
+          <article class="plan-card">
+
+            <div class="plan-header">
+
+              <span class="plan-eyebrow">
+                MAIS ESPECIALIDADES
+              </span>
+
+              <h3>
+                Fides Saúde<br>
+                Plus
+              </h3>
+
+              <p>
+                Mais opções de atendimento para você.
+              </p>
+
+            </div>
+
+            <!-- PREÇO DO PLUS -->
+            <div class="plan-price">
+              <span>A partir de</span>
+              <strong><small>R$</small> 79,90</strong>
+              <span>/ mês</span>
+            </div>
+
+            <!-- BOTÃO DO PLUS -->
+            <a
+              class="btn-plan btn-plan-outline"
+              href="https://fidesbeneficios.com.br/cadastrar.html"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Quero o Plus
+              <svg class="icon">
+                <use href="#i-arrow"/>
+              </svg>
+            </a>
+
+            <div class="plan-rule"></div>
+
+            <p class="plan-includes">
+              O que está incluso
+            </p>
+
+            <!-- BENEFÍCIOS DO PLUS -->
+            <ul class="plan-features">
+
+              <li><svg class="icon"><use href="#i-check"/></svg> Telemedicina familiar e mais de 22 especialidades</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Rede nacional de consultas presenciais</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Rede nacional de exames e laboratórios</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Seguro de vida</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Telepsicologia e assistência funeral</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Clube de assistências</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Clube de vantagens e descontos</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Clube de viagens</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Descontos em medicamentos</li>
+
+            </ul>
+
+          </article>
+
+          <!-- ==================================
+               PLANO FIDES SAÚDE TOTAL
+               ================================== -->
+
+          <article class="plan-card featured-plan">
+
+            <div class="featured-badge">
+              <svg class="icon">
+                <use href="#i-spark"/>
+              </svg>
+              MAIS VENDIDO
+            </div>
+
+            <div class="plan-header">
+
+              <span class="plan-eyebrow">
+                CUIDADO MAIS COMPLETO
+              </span>
+
+              <h3>
+                Fides Saúde<br>
+                Total
+              </h3>
+
+              <p>
+                Especialidades e odontologia
+                para cuidar ainda mais.
+              </p>
+
+            </div>
+
+            <!-- PREÇO DO TOTAL -->
+            <div class="plan-price">
+              <span>A partir de</span>
+              <strong><small>R$</small> 99,90</strong>
+              <span>/ mês</span>
+            </div>
+
+            <!-- BOTÃO DO TOTAL -->
+            <a
+              class="btn-plan btn-plan-solid"
+              href="https://fidesbeneficios.com.br/cadastrar.html"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Quero o Total
+              <svg class="icon">
+                <use href="#i-arrow"/>
+              </svg>
+            </a>
+
+            <div class="plan-rule"></div>
+
+            <p class="plan-includes">
+              O que está incluso
+            </p>
+
+            <!-- BENEFÍCIOS DO TOTAL -->
+            <ul class="plan-features">
+
+              <li><svg class="icon"><use href="#i-check"/></svg> Telemedicina familiar e mais de 22 especialidades</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Rede nacional de consultas presenciais</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Rede nacional de exames e laboratórios</li>
+              <li class="feature-highlight"><svg class="icon"><use href="#i-check"/></svg> Plano odontológico</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Seguro de vida</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Telepsicologia e assistência funeral</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Clube de assistências</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Clube de vantagens e descontos</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Clube de viagens</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Descontos em medicamentos</li>
+
+            </ul>
+
+          </article>
+
+        </div>
+
+        <!-- OBSERVAÇÕES SOBRE PREÇOS E CONDIÇÕES -->
+        <p class="plans-disclaimer">
+          * Preços apresentados conforme o site atual da Fides
+          em 18/11/2026, sujeitos à confirmação antes da publicação.
+          Disponibilidade, carências, elegibilidade, coberturas
+          e regras variam conforme o plano e contrato.
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- ========================================
+         06. BENEFÍCIOS COM ACORDEÃO
+         ======================================== -->
+
+    <section
+      class="section-pad section-soft benefits-section"
+      id="beneficios"
+    >
+
+      <div class="container">
+
+        <div class="section-heading benefits-heading">
+
+          <div>
+
+            <span class="eyebrow eyebrow-dark">
+              TUDO EM UM SÓ LUGAR
+            </span>
+
+            <h2>
+              Conheça seus
+              <span class="accent-text">benefícios.</span>
+            </h2>
+
+          </div>
+
+          <p>
+            Do atendimento médico aos descontos do dia a dia.
+            Abra cada item para entender o que cada benefício oferece.
+          </p>
+
+        </div>
+
+        <div class="benefits-grid">
+
+          <!-- COLUNA ESQUERDA -->
+          <div class="benefits-column">
+
+            <!-- TELEMEDICINA -->
+            <details class="benefit-item" open>
+
+              <summary>
+                <span class="benefit-bubble">
+                  <svg class="icon"><use href="#i-video"/></svg>
+                </span>
+
+                <strong>Telemedicina</strong>
+
+                <svg class="icon benefit-chevron">
+                  <use href="#i-chevron"/>
+                </svg>
+              </summary>
+
+              <div class="benefit-content">
+                Fides Saúde Essencial: atendimento remoto com
+                Clínico Geral e Pediatra. Nos planos Fides Saúde
+                Plus e Total, há atendimento remoto em mais de
+                22 especialidades médicas, além de Clínico
+                Geral e Pediatra.
+              </div>
+
+            </details>
+
+            <!-- DEPENDENTES -->
+            <details class="benefit-item">
+
+              <summary>
+                <span class="benefit-bubble">
+                  <svg class="icon"><use href="#i-users"/></svg>
+                </span>
+
+                <strong>Inclusão de dependentes</strong>
+
+                <svg class="icon benefit-chevron">
+                  <use href="#i-chevron"/>
+                </svg>
+              </summary>
+
+              <div class="benefit-content">
+                O associado poderá incluir até 4 dependentes
+                para utilização dos benefícios de telemedicina,
+                consultas presenciais e exames laboratoriais.
+              </div>
+
+            </details>
+
+            <!-- CONSULTAS -->
+            <details class="benefit-item">
+
+              <summary>
+                <span class="benefit-bubble">
+                  <svg class="icon"><use href="#i-heart"/></svg>
+                </span>
+
+                <strong>Consultas presenciais</strong>
+
+                <svg class="icon benefit-chevron">
+                  <use href="#i-chevron"/>
+                </svg>
+              </summary>
+
+              <div class="benefit-content">
+                Acesso à rede credenciada para consultas
+                presenciais em todo o território nacional,
+                com condições específicas do plano
+                para cada atendimento.
+              </div>
+
+            </details>
+
+            <!-- EXAMES -->
+            <details class="benefit-item">
+
+              <summary>
+                <span class="benefit-bubble">
+                  <svg class="icon"><use href="#i-map"/></svg>
+                </span>
+
+                <strong>Exames e laboratórios</strong>
+
+                <svg class="icon benefit-chevron">
+                  <use href="#i-chevron"/>
+                </svg>
+              </summary>
+
+              <div class="benefit-content">
+                Realização de exames em clínicas e laboratórios
+                conveniados, com condições especiais e descontos
+                exclusivos em todo o Brasil.
+              </div>
+
+            </details>
+
+            <!-- SEGURO DE VIDA -->
+            <details class="benefit-item">
+
+              <summary>
+                <span class="benefit-bubble">
+                  <svg class="icon"><use href="#i-shield"/></svg>
+                </span>
+
+                <strong>Seguro de vida</strong>
+
+                <svg class="icon benefit-chevron">
+                  <use href="#i-chevron"/>
+                </svg>
+              </summary>
+
+              <div class="benefit-content">
+                Cobertura para eventos previstos na apólice,
+                incluindo acidentes pessoais cobertos, conforme
+                limites, critérios e condições do produto contratado.
+                Consulte os valores vigentes com a Fides.
+              </div>
+
+            </details>
+
+            <!-- TELEPSICOLOGIA -->
+            <details class="benefit-item">
+
+              <summary>
+                <span class="benefit-bubble">
+                  <svg class="icon"><use href="#i-smile"/></svg>
+                </span>
+
+                <strong>Telepsicologia</strong>
+
+                <svg class="icon benefit-chevron">
+                  <use href="#i-chevron"/>
+                </svg>
+              </summary>
+
+              <div class="benefit-content">
+                Direito a uma consulta mensal por videoconferência
+                com profissional de psicologia credenciado,
+                observadas as regras de utilização do plano.
+              </div>
+
+            </details>
+
+          </div>
+
+          <!-- COLUNA DIREITA -->
+          <div class="benefits-column">
+
+            <!-- ASSISTÊNCIA FUNERAL -->
+            <details class="benefit-item">
+
+              <summary>
+                <span class="benefit-bubble">
+                  <svg class="icon"><use href="#i-heart"/></svg>
+                </span>
+
+                <strong>Assistência funeral</strong>
+
+                <svg class="icon benefit-chevron">
+                  <use href="#i-chevron"/>
+                </svg>
+              </summary>
+
+              <div class="benefit-content">
+                Assistência para despesas e serviços funerários
+                em caso de falecimento do associado, conforme
+                regulamento. O site atual informa condições de
+                elegibilidade para titulares até 65 anos e
+                extensão ao cônjuge e filhos até 21 anos.
+              </div>
+
+            </details>
+
+            <!-- CLUBE DE ASSISTÊNCIAS -->
+            <details class="benefit-item">
+
+              <summary>
+                <span class="benefit-bubble">
+                  <svg class="icon"><use href="#i-users"/></svg>
+                </span>
+
+                <strong>Clube de assistências</strong>
+
+                <svg class="icon benefit-chevron">
+                  <use href="#i-chevron"/>
+                </svg>
+              </summary>
+
+              <div class="benefit-content">
+                Inclui assistência cesta básica e auxílio
+                natalidade, sujeitos às coberturas, valores
+                e critérios estabelecidos no regulamento
+                e nas condições do plano contratado.
+              </div>
+
+            </details>
+
+            <!-- CLUBE DE VIAGENS -->
+            <details class="benefit-item">
+
+              <summary>
+                <span class="benefit-bubble">
+                  <svg class="icon"><use href="#i-map"/></svg>
+                </span>
+
+                <strong>Clube de viagens</strong>
+
+                <svg class="icon benefit-chevron">
+                  <use href="#i-chevron"/>
+                </svg>
+              </summary>
+
+              <div class="benefit-content">
+                Descontos exclusivos em viagens, cruzeiros,
+                excursões, hotéis, pousadas, colônias de férias
+                e resorts parceiros em todo o território nacional.
+              </div>
+
+            </details>
+
+            <!-- VANTAGENS E DESCONTOS -->
+            <details class="benefit-item">
+
+              <summary>
+                <span class="benefit-bubble">
+                  <svg class="icon"><use href="#i-spark"/></svg>
+                </span>
+
+                <strong>Vantagens e descontos</strong>
+
+                <svg class="icon benefit-chevron">
+                  <use href="#i-chevron"/>
+                </svg>
+              </summary>
+
+              <div class="benefit-content">
+                Clube de vantagens com ofertas e descontos
+                em produtos e serviços de estabelecimentos
+                credenciados em todo o país, conforme disponibilidade
+                e condições de cada parceiro.
+              </div>
+
+            </details>
+
+            <!-- DESCONTOS EM MEDICAMENTOS -->
+            <details class="benefit-item">
+
+              <summary>
+                <span class="benefit-bubble">
+                  <svg class="icon"><use href="#i-heart"/></svg>
+                </span>
+
+                <strong>Descontos em medicamentos</strong>
+
+                <svg class="icon benefit-chevron">
+                  <use href="#i-chevron"/>
+                </svg>
+              </summary>
+
+              <div class="benefit-content">
+                Descontos em medicamentos, produtos de higiene
+                pessoal e itens de beleza em farmácias
+                conveniadas em todo o território nacional,
+                conforme condições dos parceiros.
+              </div>
+
+            </details>
+
+            <!-- ODONTOLÓGICO -->
+            <details class="benefit-item">
+
+              <summary>
+                <span class="benefit-bubble">
+                  <svg class="icon"><use href="#i-smile"/></svg>
+                </span>
+
+                <strong>Plano odontológico</strong>
+
+                <svg class="icon benefit-chevron">
+                  <use href="#i-chevron"/>
+                </svg>
+              </summary>
+
+              <div class="benefit-content">
+                Disponível no Fides Saúde Total.
+                Cobertura odontológica incluindo urgência,
+                emergência, diagnóstico, prevenção, periodontia,
+                endodontia, cirurgias e próteses,
+                conforme o Rol de Procedimentos da ANS
+                e as condições contratuais vigentes.
+              </div>
+
+            </details>
+
+          </div>
+
+        </div>
+
+        <!-- AVISO SOBRE CONDIÇÕES DOS PLANOS -->
+        <div class="benefits-notice">
+
+          <svg class="icon">
+            <use href="#i-shield"/>
+          </svg>
+
+          <p>
+            <strong>Transparência em primeiro lugar.</strong>
+            Limites de utilização, carências, coberturas,
+            elegibilidade e condições de acesso dependem do produto
+            e das regras contratuais.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ========================================
+         07. CONFIANÇA E DIFERENCIAIS
+         ======================================== -->
+
+    <section class="section-pad trust-section">
+
+      <div class="container trust-layout">
+
+        <div class="trust-copy">
+
+          <span class="eyebrow eyebrow-dark">
+            SEGURANÇA E PROXIMIDADE
+          </span>
+
+          <h2>
+            Cuidado com a saúde pede
+            <span class="accent-text">confiança.</span>
+          </h2>
+
+          <p>
+            A Fides trabalha com parceiros e processos para tornar
+            cada etapa mais clara, do primeiro contato
+            ao uso dos benefícios.
+          </p>
+
+        </div>
+
+        <div class="trust-grid">
+
+          <!-- DIFERENCIAL 1 -->
+          <div>
+
+            <span class="trust-icon">
+              <svg class="icon">
+                <use href="#i-shield"/>
+              </svg>
+            </span>
+
+            <h3>Dados protegidos</h3>
+
+            <p>
+              Compromisso com a segurança e privacidade
+              das suas informações.
+            </p>
+
+          </div>
+
+          <!-- DIFERENCIAL 2 -->
+          <div>
+
+            <span class="trust-icon">
+              <svg class="icon">
+                <use href="#i-map"/>
+              </svg>
+            </span>
+
+            <h3>Rede credenciada</h3>
+
+            <p>
+              Parcerias com clínicas, laboratórios
+              e profissionais qualificados.
+            </p>
+
+          </div>
+
+          <!-- DIFERENCIAL 3 -->
+          <div>
+
+            <span class="trust-icon">
+              <svg class="icon">
+                <use href="#i-check"/>
+              </svg>
+            </span>
+
+            <h3>Contrato claro</h3>
+
+            <p>
+              Informações e condições para você
+              contratar com mais segurança.
+            </p>
+
+          </div>
+
+          <!-- DIFERENCIAL 4 -->
+          <div>
+
+            <span class="trust-icon">
+              <svg class="icon">
+                <use href="#i-heart"/>
+              </svg>
+            </span>
+
+            <h3>Atendimento humano</h3>
+
+            <p>
+              Uma equipe preparada para orientar
+              sua jornada com a Fides.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ========================================
+         08. EMPRESAS E SEGUROS
+         ======================================== -->
+
+    <section
+      class="section-pad universes-section"
+      aria-label="Outras soluções Fides"
+    >
+
+      <div class="container">
+
+        <div class="section-heading section-heading-compact">
+
+          <span class="eyebrow eyebrow-dark">
+            A FIDES VAI ALÉM
+          </span>
+
+          <h2>
+            Mais soluções,
+            <span class="accent-text">
+              a mesma confiança.
+            </span>
+          </h2>
+
+          <p>
+            Esta página é dedicada a você e sua família.
+            Se sua necessidade é outra,
+            conheça também as frentes da Fides.
+          </p>
+
+        </div>
+
+        <div class="universe-grid">
+
+          <!-- CARD PARA EMPRESAS -->
+          <article class="universe-card universe-business">
+
+            <span class="universe-icon">
+              <svg class="icon">
+                <use href="#i-building"/>
+              </svg>
+            </span>
+
+            <div>
+
+              <span class="little-tag">
+                FIDES PARA EMPRESAS
+              </span>
+
+              <h3>
+                Cuidando de quem faz sua empresa acontecer.
+              </h3>
+
+              <p>
+                Saúde e benefícios para seus colaboradores,
+                com atendimento especializado.
+              </p>
+
+              <a
+                href="empresas.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="universe-link"
+              >
+                Conhecer soluções empresariais
+
+                <svg class="icon">
+                  <use href="#i-arrow"/>
+                </svg>
+              </a>
+
+            </div>
+
+          </article>
+
+          <!-- CARD FIDES SEGUROS -->
+          <article
+            class="universe-card universe-insurance"
+            id="seguros"
+          >
+
+            <span class="universe-icon">
+              <svg class="icon">
+                <use href="#i-shield"/>
+              </svg>
+            </span>
+
+            <div>
+
+              <span class="little-tag">
+                FIDES SEGUROS
+              </span>
+
+              <h3>
+                Proteção para as diferentes fases da vida.
+              </h3>
+
+              <p>
+                Conheça nossas soluções de seguros
+                e receba orientação personalizada.
+              </p>
+
+              <!-- LINK PARA seguros.html -->
+              <a
+                href="seguros.html"
+                class="universe-link"
+              >
+                Conhecer a Fides Seguros
+
+                <svg class="icon">
+                  <use href="#i-arrow"/>
+                </svg>
+              </a>
+
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ========================================
+         09. CHAMADA FINAL PARA CONTRATAÇÃO
+         ======================================== -->
+
+    <section class="final-cta section-pad">
+
+      <div class="container final-inner">
+
+        <div>
+
+          <span class="eyebrow eyebrow-light">
+            O PRÓXIMO PASSO É SEU
+          </span>
+
+          <h2>
+            Sua saúde merece
+            <em>mais facilidade.</em>
+          </h2>
+
+          <p>
+            Conheça os planos e descubra como os benefícios
+            da Fides podem fazer parte do seu dia a dia.
+          </p>
+
+        </div>
+
+        <div class="final-actions">
+
+          <a
+            class="btn-primary-fides"
+            href="https://fidesbeneficios.com.br/cadastrar.html"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Quero contratar
+
+            <svg class="icon">
+              <use href="#i-arrow"/>
+            </svg>
+          </a>
+
+          <a
+            class="btn-text-light"
+            href="https://wa.me/5511917738000?text=Ol%C3%A1%2C%20preciso%20de%20ajuda%20para%20escolher%20um%20plano%20Fides."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="icon">
+              <use href="#i-whatsapp"/>
+            </svg>
+            Conversar no WhatsApp
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- ==========================================
+       RODAPÉ DO SITE
+       ========================================== -->
+
+  <footer class="site-footer">
+
+    <div class="container footer-top">
+
+      <!-- LOGO E DESCRIÇÃO -->
+      <div class="footer-brand">
+
+        <a
+          class="brand"
+          href="#topo"
+          aria-label="Voltar ao início"
+        >
+
+          <img
+            class="brand-img"
+            src="imagens/Logo-Fides-Beneficios-white.png"
+            alt="Fides Benefícios"
+            width="141"
+            height="78"
+          >
+
+          <span class="brand-fallback" aria-hidden="true">
+            <strong>fides</strong>
+            <small>Benefícios</small>
+          </span>
+
+        </a>
+
+        <p>
+          Soluções acessíveis em saúde,
+          com atendimento humano e rede
+          de abrangência nacional.
+        </p>
+
+      </div>
+
+      <!-- LINKS DA HOME -->
+      <div class="footer-links">
+
+        <h3>Navegue</h3>
+
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#planos">Nossos planos</a>
+        <a href="#beneficios">Benefícios</a>
+
+      </div>
+
+      <!-- LINKS DAS OUTRAS PÁGINAS -->
+      <div class="footer-links">
+
+        <h3>Outras soluções</h3>
+
+        <a
+          href="empresas.html"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Fides para Empresas
+        </a>
+
+        <!-- LINK DO RODAPÉ PARA SEGUROS -->
+        <a href="seguros.html">
+          Fides Seguros
+        </a>
+
+        <a
+          href="https://fidesbeneficios.com.br/privacidade.html"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Política de Privacidade
+        </a>
+
+        <a
+          href="https://fidesbeneficios.com.br/termos.html"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Termos de Uso
+        </a>
+
+      </div>
+
+      <!-- CONTATOS -->
+      <div class="footer-links">
+
+        <h3>Fale conosco</h3>
+
+        <a
+          href="https://wa.me/5511917738000"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          (11) 91773-8000
+        </a>
+
+        <a
+          href="https://instagram.com/fidesbeneficios/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Instagram @fidesbeneficios
+        </a>
+
+        <span>
+          Atendimento pelo WhatsApp
+        </span>
+
+      </div>
+
+    </div>
+
+    <!-- DIREITOS AUTORAIS -->
+    <div class="container footer-bottom">
+
+      <span>
+        &copy;
+        <span id="copyright-year">2026</span>
+        Fides Benefícios. Todos os direitos reservados.
+      </span>
+
+      <span>
+        Feito para cuidar de você.
+      </span>
+
+    </div>
+
+  </footer>
+
+  <!-- ==========================================
+       BOTÃO FLUTUANTE DO WHATSAPP
+       ========================================== -->
+
+  <a
+    class="floating-whats"
+    href="https://wa.me/5511917738000?text=Ol%C3%A1%2C%20quero%20falar%20com%20a%20Fides."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Fale com a Fides pelo WhatsApp"
+  >
+
+    <svg class="icon">
+      <use href="#i-whatsapp"/>
+    </svg>
+
+    <span>Fale com a Fides</span>
+
+  </a>
+
+  <!-- ==========================================
+       BOTÃO VOLTAR AO TOPO
+       ========================================== -->
+
+  <button
+    type="button"
+    class="back-to-top"
+    aria-label="Voltar ao topo"
+    title="Voltar ao topo"
+  >
+    <svg class="icon">
+      <use href="#i-arrow-up"/>
+    </svg>
+  </button>
+
+  <!-- ==========================================
+       JAVASCRIPT DA FIDES
+       ========================================== -->
+
+  
+<!-- ==========================================
+     BOOTSTRAP - FUNCIONAMENTO DO CARROSSEL
+     ========================================== -->
+
+<script
+  src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+  defer
+></script>
+
+<!-- JAVASCRIPT PRINCIPAL DA FIDES -->
+<script src="js/main.js" defer></script>
+
+
+</body>
+</html>

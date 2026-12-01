@@ -1,0 +1,665 @@
+/* ============================================================
+   FIDES SEGUROS - CSS EXCLUSIVO DA LANDING /seguros/
+   Herda cores, botoes, header e footer de css/style.css
+   Edite este arquivo para mudar o visual SEM alterar a Home.
+   ============================================================ */
+
+.page-seguros { --insurance-accent: #a5f6eb; --insurance-ice: #eafffb; overflow-x: hidden; }
+.page-seguros .active-insurance { background: rgba(103,232,223,.12); border-color: rgba(149,251,233,.72); color: #d5fff9; }
+.page-seguros .section-heading { max-width: 760px; }
+.page-seguros h2 { letter-spacing: -.051em; }
+.page-seguros .icon { stroke-width: 1.75; }
+.insurance-section { padding: 108px 0; }
+
+/* 01 - HERO */
+.insurance-hero { position: relative; overflow: hidden; background: radial-gradient(ellipse 48% 66% at 80% 50%, rgba(36,94,163,.48), transparent 83%), radial-gradient(circle at 56% 4%, rgba(36,167,199,.16), transparent 37%), linear-gradient(113deg,#061b42 7%,#0a2858 65%,#0c3066 100%); color: #fff; }
+.insurance-hero::before { content: ''; position: absolute; width: 920px; height: 920px; right: -410px; top: -440px; border: 1px solid rgba(139,224,242,.12); border-radius: 50%; box-shadow: 0 0 0 125px rgba(106,216,255,.026), 0 0 0 250px rgba(106,216,255,.016); pointer-events: none; }
+.hero-grid-glow { position: absolute; inset: 0; opacity: .26; background-image: radial-gradient(circle, rgba(183,236,247,.22) .8px, transparent 1px); background-size: 34px 34px; -webkit-mask-image: linear-gradient(90deg, transparent 47%, #000 100%); mask-image: linear-gradient(90deg, transparent 47%, #000 100%); }
+.insurance-hero-layout { min-height: 650px; display: grid; grid-template-columns: 1.06fr .94fr; align-items: center; gap: 36px; position: relative; padding-top: 50px; padding-bottom: 43px; }
+.insurance-hero-copy { position: relative; z-index: 2; padding-bottom: 16px; }
+.insurance-hero h1 { font-size: clamp(3.3rem,5.05vw,5.3rem); line-height: 1.115; letter-spacing: -.064em; font-weight: 800; max-width: 700px; margin: 23px 0 24px; }
+.insurance-hero h1 span { color: #99f3e9; }
+.insurance-hero-copy > p { color: #c2d4ea; max-width: 540px; font-size: 18px; line-height: 1.84; }
+.insurance-hero-actions { display: flex; align-items: center; gap: 26px; flex-wrap: wrap; margin-top: 31px; }
+.insurance-hero-trust { display: flex; flex-wrap: wrap; gap: 19px 24px; margin-top: 35px; }
+.insurance-hero-trust span { display: inline-flex; align-items: center; gap: 7px; color: #adc5e2; font-size: 12px; }
+.insurance-hero-trust .icon { width: 15px; height: 15px; color: #9af4e9; }
+.insurance-hero-bottom { display: flex; justify-content: space-between; align-items: center; color: #8aa4c7; font-size: 12px; padding-top: 1px; padding-bottom: 19px; }
+.insurance-hero-bottom a { color: #a6f6ef; display: grid; place-items: center; width: 30px; height: 30px; border: 1px solid rgba(179,234,242,.35); border-radius: 50%; }
+.insurance-hero-bottom a .icon { width: 16px; height: 16px; }
+
+/* CSS illustration in hero */
+.insurance-scene { position: relative; min-width: 0; height: 520px; isolation: isolate; display: grid; place-items: center; }
+.scene-orbit { position: absolute; border-radius: 50%; }
+.orbit-a { width: min(100%,510px); aspect-ratio: 1; background: radial-gradient(circle,rgba(55,149,218,.49),rgba(33,100,166,.27) 59%,transparent 71%); }
+.orbit-b { width: 465px; height: 465px; border: 1px solid rgba(132,217,242,.2); transform: rotate(-16deg); box-shadow: inset 0 0 70px rgba(36,135,210,.12); }
+.scene-center-card { position: relative; z-index: 2; width: 310px; min-height: 382px; display: flex; flex-direction: column; align-items: center; padding: 31px 27px 24px; text-align: center; color: #19325b; background: linear-gradient(153deg,#fff 10%,#f5fbff 56%,#e7f6fb 100%); box-shadow: 0 37px 80px rgba(0,10,35,.38), inset 0 1px 0 #fff; border: 1px solid rgba(255,255,255,.9); border-radius: 29px; transform: rotate(-3deg); }
+.scene-center-card::before { content: ''; position: absolute; width: 130px; height: 10px; border-radius: 0 0 12px 12px; top: 0; background: #dceaf7; }
+.scene-card-eyebrow { color: #4b6591; font-family: Manrope,sans-serif; letter-spacing: .16em; font-weight: 700; font-size: 10px; }
+.scene-card-eyebrow b { color: #226add; font-weight: 800; }
+.scene-main-shield { margin: 38px auto 22px; display: grid; place-items: center; height: 145px; width: 145px; border-radius: 39px; background: radial-gradient(circle at 30% 20%,#62e1de,#1288be 75%); box-shadow: 0 17px 33px rgba(7,100,155,.22), inset 0 2px 5px rgba(255,255,255,.35); transform: rotate(3deg); }
+.scene-main-shield .icon { width: 79px; height: 79px; color: #fff; stroke-width: 1.05; }
+.scene-center-card > strong { font-family: Manrope,sans-serif; font-size: 19px; line-height: 1.4; letter-spacing: -.05em; }
+.scene-card-bottom { color: #5f86a1; font-size: 10px; margin-top: 22px; border-top: 1px solid #e0edf4; padding-top: 18px; width: 100%; }
+.scene-online-dot { display: inline-block; vertical-align: middle; width: 7px; height: 7px; background: #21c4ae; border-radius: 50%; margin-right: 5px; box-shadow: 0 0 0 4px #daf8f4; }
+.scene-float { display: flex; align-items: center; gap: 11px; min-width: 179px; position: absolute; z-index: 4; padding: 12px 15px; background: rgba(255,255,255,.97); color: #233a58; border: 1px solid #eaf1fa; border-radius: 15px; box-shadow: 0 16px 46px rgba(1,22,56,.23); }
+.scene-float-icon { display: grid; place-items: center; width: 39px; height: 39px; flex: none; border-radius: 11px; }
+.scene-float-icon .icon { width: 20px; height: 20px; }
+.float-mint { background: #d4f9f0; color: #078a8f; }
+.float-blue { background: #e3eaff; color: #386ae8; }
+.float-sky { background: #e0f7fc; color: #1b8fb7; }
+.scene-float span:last-child { display: grid; gap: 3px; }
+.scene-float b { font-size: 11px; font-weight: 800; }
+.scene-float small { font-size: 10px; color: #72859b; }
+.scene-float-family { top: 58px; right: -4px; transform: rotate(5deg); }
+.scene-float-income { bottom: 76px; left: -18px; transform: rotate(3deg); }
+.scene-float-phone { bottom: 33px; right: -14px; transform: rotate(-5deg); }
+.scene-spark { position: absolute; width: 12px; height: 12px; background: #7fe5df; transform: rotate(45deg); opacity: .75; border-radius: 2px; }
+.scene-spark-one { top: 100px; left: 65px; }.scene-spark-two { bottom: 98px; right: 36px; height: 8px; width: 8px; }
+
+/* 02 - INTERACTIVE SELECTOR */
+.need-section { background: #fff; }
+.need-layout { display: grid; grid-template-columns: .84fr 1.16fr; gap: clamp(35px,5.8vw,87px); align-items: center; }
+.need-copy h2 { margin: 14px 0 21px; max-width: 510px; }
+.need-copy > p { color: #63758b; font-size: 17px; line-height: 1.8; max-width: 420px; }
+.need-footnote { display: flex; align-items: flex-start; gap: 12px; margin-top: 30px; max-width: 370px; color: #8090a7; font-size: 12px; line-height: 1.65; }
+.need-footnote .icon { width: 20px; height: 20px; color: #3b76e4; }
+.need-interactive { padding: 18px; border: 1px solid #e0e9f3; background: linear-gradient(135deg,#f8fbff,#eef6fb); border-radius: 27px; box-shadow: 0 27px 65px rgba(13,47,91,.06); }
+.need-options { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; }
+.need-choice { display: flex; align-items: center; gap: 11px; min-height: 80px; padding: 16px 13px; background: #fff; border-radius: 15px; border: 1.5px solid #e5ebf4; color: #1d3153; text-align: left; font-weight: 800; font-size: 13px; transition: .2s ease; }
+.need-choice:hover { border-color: #8caef3; transform: translateY(-2px); }
+.need-choice[aria-pressed='true'] { background: #102e65; border-color: #102e65; color: #fff; box-shadow: 0 8px 18px rgba(15,51,112,.18); }
+.need-choice-icon { width: 36px; height: 36px; border-radius: 11px; flex: none; display: grid; place-items: center; background: #edf6ff; color: #2866d5; }
+.need-choice[aria-pressed='true'] .need-choice-icon { background: rgba(179,248,235,.17); color: #a4f5eb; }
+.need-choice-icon .icon { width: 19px; height: 19px; }
+.need-choice-arrow { width: 15px; height: 15px; margin-left: auto; color: #99a9bb; }
+.need-choice[aria-pressed='true'] .need-choice-arrow { color: #bdf8ef; }
+.need-result { background: #fff; border-radius: 15px; padding: 25px 25px 22px; margin-top: 10px; border: 1px solid #e7ebf4; }
+.need-result-label { display: flex; align-items: center; gap: 6px; letter-spacing: .12em; font-weight: 800; color: #2878c4; font-size: 10px; }
+.need-result-label .icon { width: 14px; height: 14px; }
+.need-result h3 { font-size: 22px; margin: 12px 0 10px; }
+.need-result p { font-size: 13px; line-height: 1.75; color: #64758b; max-width: 500px; }
+.need-result-link { display: inline-flex; align-items: center; gap: 14px; font-size: 12px; color: #1d55b9; font-weight: 800; margin-top: 20px; }
+.need-result-link:hover { color: #0a2d78; }
+.need-result-link .icon { width: 17px; height: 17px; }
+
+/* 03 - PRODUCTS */
+.insurance-products { background: #f5f8fc; }
+.insurance-heading { display: flex; align-items: end; justify-content: space-between; gap: 65px; margin-bottom: 44px; }
+.insurance-heading > div { max-width: 680px; }
+.insurance-heading h2 { margin-top: 14px; }
+.insurance-heading > p { max-width: 300px; flex: none; color: #62738a; line-height: 1.75; font-size: 14px; margin-bottom: 4px; }
+.insurance-products-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 19px; }
+.insurance-product-card { --card-accent: #236be2; --card-pale: #e4efff; min-width: 0; position: relative; overflow: hidden; min-height: 365px; display: flex; flex-direction: column; align-items: start; background: #fff; border: 1px solid #e6edf6; border-radius: 22px; padding: 29px 28px 25px; transition: transform .25s, box-shadow .25s, border-color .25s; }
+.insurance-product-card:hover { transform: translateY(-6px); border-color: #d2dff2; box-shadow: 0 23px 48px rgba(14,42,89,.085); }
+.insurance-product-card::before { position: absolute; content: ''; width: 170px; height: 170px; top: -95px; right: -93px; border-radius: 50%; background: var(--card-pale); opacity: .7; box-shadow: 0 0 0 32px color-mix(in srgb, var(--card-pale), transparent 65%); }
+.product-icon { display: grid; place-items: center; width: 55px; height: 55px; border-radius: 16px; color: var(--card-accent); background: var(--card-pale); margin-bottom: 26px; }
+.product-icon .icon { width: 27px; height: 27px; }
+.product-index { display: block; font-size: 10px; font-weight: 800; letter-spacing: .15em; color: var(--card-accent); }
+.insurance-product-card h3 { font-size: 23px; margin: 8px 0 11px; }
+.insurance-product-card p { color: #6c7c91; font-size: 13px; line-height: 1.75; min-height: 70px; }
+.insurance-product-card ul { display: flex; flex-direction: column; gap: 6px; list-style: none; padding: 0; margin: 17px 0 25px; }
+.insurance-product-card li { font-size: 11px; color: #51667f; display: flex; align-items: center; gap: 8px; }
+.insurance-product-card li::before { content: ''; width: 6px; height: 6px; flex: none; border-radius: 50%; background: var(--card-accent); opacity: .8; }
+.insurance-product-card > a { display: flex; align-items: center; gap: 11px; margin-top: auto; padding-top: 14px; font-size: 12px; font-weight: 800; color: var(--card-accent); }
+.insurance-product-card > a .icon { width: 16px; height: 16px; transition: transform .2s; }
+.insurance-product-card > a:hover .icon { transform: translateX(4px); }
+.product-family { --card-accent: #2d60d2; --card-pale: #e8efff; }
+.product-income { --card-accent: #048e93; --card-pale: #e3f9f7; }
+.product-cell { --card-accent: #7259d8; --card-pale: #f0eafb; }
+.product-driver { --card-accent: #147db9; --card-pale: #e1f5fd; }
+.product-accident { --card-accent: #cd7747; --card-pale: #fff0e7; }
+.product-health { --card-accent: #5081bd; --card-pale: #eaf1fa; }
+.insurance-caveat { display: flex; align-items: flex-start; gap: 11px; margin-top: 27px; color: #738297; font-size: 12px; line-height: 1.7; max-width: 1030px; }
+.insurance-caveat .icon { flex: none; width: 18px; height: 18px; color: #3674c6; }
+
+/* 04 - APP DRIVERS FEATURE */
+.insurance-highlight { position: relative; overflow: hidden; background: linear-gradient(112deg,#0c2856 0%,#103d72 100%); color: #fff; }
+.insurance-highlight::before { content: ''; position: absolute; border-radius: 50%; width: 800px; height: 800px; right: -430px; top: -600px; border: 1px solid rgba(167,240,249,.14); box-shadow: 0 0 0 130px rgba(174,238,250,.017); }
+.highlight-layout { display: grid; grid-template-columns: .85fr 1.15fr; min-height: 475px; align-items: center; gap: 65px; padding-top: 55px; padding-bottom: 55px; }
+.highlight-illustration { position: relative; min-height: 345px; display: grid; place-items: center; }
+.highlight-ring { position: absolute; border-radius: 50%; }
+.highlight-ring-1 { width: 350px; height: 350px; background: radial-gradient(circle,#195f9d,#124375 57%,rgba(36,127,194,.08) 70%); }
+.highlight-ring-2 { width: 310px; height: 310px; border: 1px solid rgba(164,240,244,.15); }
+.highlight-road { position: absolute; width: 240px; height: 240px; border: 3px dashed rgba(166,233,246,.3); border-radius: 50%; transform: rotate(-25deg); }
+.highlight-road span { position: absolute; width: 10px; height: 10px; border-radius: 50%; background: #83f2e3; box-shadow: 0 0 0 6px rgba(98,209,224,.1); }
+.highlight-road span:nth-child(1) { top: 14px; left: 51px; }.highlight-road span:nth-child(2) { right: 0; top: 122px; }.highlight-road span:nth-child(3) { bottom: 18px; left: 35px; }
+.highlight-car { position: relative; display: grid; place-items: center; width: 150px; height: 150px; background: linear-gradient(145deg,#d6fffc,#a2e9ee); border-radius: 39px; box-shadow: 0 20px 55px rgba(0,12,34,.22); transform: rotate(-8deg); }
+.highlight-car .icon { color: #0d4480; width: 84px; height: 84px; stroke-width: 1.2; transform: rotate(8deg); }
+.highlight-bubble { position: absolute; bottom: 15px; right: -6px; display: flex; align-items: center; gap: 10px; background: #fff; padding: 13px 17px; color: #132f53; border-radius: 13px; box-shadow: 0 17px 36px rgba(0,13,39,.21); transform: rotate(4deg); }
+.highlight-bubble span { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: #ddf7f2; color: #058c93; }
+.highlight-bubble .icon { width: 20px; height: 20px; }
+.highlight-bubble b { font-size: 11px; line-height: 1.5; }
+.highlight-copy { position: relative; z-index: 1; }
+.highlight-copy h2 { margin: 14px 0 22px; max-width: 690px; font-size: clamp(2.25rem,3.8vw,3.8rem); color: #fff; }
+.highlight-copy h2 em { color: #9df5e9; font-style: normal; }
+.highlight-copy p { color: #bed4ed; font-size: 16px; line-height: 1.8; max-width: 620px; margin-bottom: 27px; }
+
+/* 05 - HEALTH PLANS CROSS-SELL */
+.health-section { background: #fff; }
+.health-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: center; }
+.health-copy h2 { margin: 15px 0 22px; }
+.health-copy > p { color: #66768c; font-size: 16px; line-height: 1.8; max-width: 560px; }
+.health-notice { display: flex; gap: 12px; max-width: 510px; padding: 18px 21px; background: #f1f8fc; border: 1px solid #e1edf7; border-radius: 13px; color: #45627d; font-size: 12px; line-height: 1.6; margin: 24px 0; }
+.health-notice .icon { width: 20px; height: 20px; color: #178e9c; flex: none; }
+.health-link { display: inline-flex; align-items: center; gap: 11px; color: #1e59bf; font-size: 13px; font-weight: 800; }
+.health-link .icon { width: 17px; height: 17px; }
+.health-link:hover { color: #0d347a; }
+.health-display { position: relative; overflow: hidden; padding: 31px; background: linear-gradient(135deg,#e8f7fb 0%,#f4f9ff 55%,#eef2ff 100%); border: 1px solid #dfeef5; border-radius: 27px; min-height: 360px; box-shadow: 0 24px 65px rgba(17,74,120,.07); }
+.health-display::before { position: absolute; content: ''; border: 1px solid rgba(22,134,184,.13); width: 470px; height: 470px; top: -300px; right: -250px; border-radius: 50%; box-shadow: 0 0 0 52px rgba(48,131,189,.035); }
+.health-display-top { display: flex; align-items: center; gap: 11px; color: #0c5c9c; font-family: Manrope,sans-serif; font-size: 12px; font-weight: 800; letter-spacing: .12em; }
+.health-orb { width: 41px; height: 41px; border-radius: 12px; background: #fff; display: grid; place-items: center; }
+.health-orb .icon { width: 23px; height: 23px; }
+.health-mini-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 38px 0; position: relative; }
+.health-mini-grid > div { display: flex; flex-direction: column; padding: 23px 19px; background: #fff; box-shadow: 0 12px 26px rgba(21,91,139,.07); border: 1px solid #e4eef4; border-radius: 17px; }
+.health-mini-grid .icon { width: 27px; height: 27px; margin-bottom: 18px; color: #2c85c7; }
+.health-mini-grid strong { color: #183858; font-size: 13px; margin-bottom: 7px; }
+.health-mini-grid small { color: #7a8ca4; font-size: 11px; }
+.health-display-bottom { display: flex; gap: 8px; align-items: center; justify-content: space-between; font-size: 12px; color: #5a7a98; }
+.health-display-bottom .icon { width: 19px; height: 19px; color: #2676bd; }
+
+/* 06 - STEPS */
+.insurance-steps { background: #f5f8fc; }
+.insurance-steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.insurance-steps-grid article { position: relative; min-height: 265px; padding: 30px; border: 1px solid #e6edf7; border-radius: 21px; background: #fff; }
+.step-number { position: absolute; top: 26px; right: 29px; color: #dbe6f4; font-family: Manrope,sans-serif; font-size: 45px; font-weight: 800; line-height: 1; letter-spacing: -.09em; }
+.step-line-icon { display: grid; place-items: center; width: 54px; height: 54px; border-radius: 15px; background: #e6f3fc; color: #286cba; }
+.step-line-icon .icon { width: 26px; height: 26px; }
+.insurance-steps-grid h3 { margin: 34px 0 11px; font-size: 18px; }
+.insurance-steps-grid p { font-size: 13px; color: #6b7b90; line-height: 1.75; }
+
+/* 07 - FAQ */
+.insurance-faq { background: #fff; }
+.faq-layout { display: grid; grid-template-columns: .77fr 1.23fr; gap: 80px; align-items: start; }
+.faq-intro { position: sticky; top: 120px; }
+.faq-intro h2 { margin: 15px 0 19px; }
+.faq-intro > p { font-size: 16px; color: #68798e; line-height: 1.78; max-width: 390px; }
+.faq-contact { display: inline-flex; align-items: center; gap: 10px; color: #1e5fca; font-size: 13px; font-weight: 800; margin-top: 22px; }
+.faq-contact .icon { width: 21px; height: 21px; }
+.faq-items { display: flex; flex-direction: column; gap: 11px; }
+.faq-items details { background: #f7f9fd; border: 1px solid #e6ebf2; border-radius: 15px; overflow: hidden; }
+.faq-items details[open] { background: #fff; border-color: #ccdbf0; box-shadow: 0 8px 27px rgba(19,50,97,.045); }
+.faq-items summary { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 21px 22px; cursor: pointer; list-style: none; font-size: 14px; font-weight: 800; color: #223858; line-height: 1.5; }
+.faq-items summary::-webkit-details-marker { display: none; }
+.faq-items summary .icon { color: #3269c1; width: 18px; height: 18px; transition: transform .18s; }
+.faq-items details[open] summary .icon { transform: rotate(180deg); }
+.faq-items details p { color: #65778d; font-size: 13px; line-height: 1.85; padding: 0 22px 22px; }
+
+/* 08 - CTA, FOOTER */
+.insurance-final-cta { padding: 95px 0; }
+.insurance-final-cta h2 { max-width: 750px; }
+.insurance-final-cta .final-actions { min-width: 238px; }
+.insurance-legal-note { padding-top: 17px; padding-bottom: 20px; color: #8ba2c2; line-height: 1.65; font-size: 10px; border-top: 1px solid rgba(255,255,255,.1); }
+.page-seguros .site-footer .footer-bottom { border-color: rgba(255,255,255,.07); }
+
+/* Responsive adjustments */
+@media (max-width: 1180px) {
+  .insurance-scene { transform: scale(.91); transform-origin: center; }
+  .insurance-hero h1 { font-size: clamp(3.05rem, 5.15vw, 4.5rem); }
+  .highlight-layout { gap: 36px; }
+  .health-layout { gap: 42px; }
+  .faq-layout { gap: 45px; }
+}
+@media (max-width: 991px) {
+  .insurance-section { padding: 86px 0; }
+  .insurance-hero-layout { grid-template-columns: 1fr; padding-top: 79px; padding-bottom: 15px; gap: 6px; }
+  .insurance-hero-copy { max-width: 710px; }
+  .insurance-hero h1 { font-size: clamp(3.35rem,7.4vw,5rem); }
+  .insurance-scene { transform: none; width: min(100%,580px); margin-inline: auto; height: 450px; }
+  .scene-float-family { right: 4px; }.scene-float-income { left: 2px; }.scene-float-phone { right: 4px; }
+  .need-layout { grid-template-columns: 1fr; gap: 34px; }.need-copy h2 { max-width: 700px; }.need-copy > p { max-width: 650px; }
+  .need-footnote { margin-top: 17px; }
+  .insurance-heading { align-items: start; flex-direction: column; gap: 15px; }.insurance-heading > p { max-width: 680px; }
+  .insurance-products-grid { grid-template-columns: repeat(2,1fr); }
+  .highlight-layout { grid-template-columns: .8fr 1.2fr; gap: 25px; }.highlight-illustration { transform: scale(.82); transform-origin: center; }
+  .health-layout { grid-template-columns: 1fr; }.health-copy { max-width: 720px; }
+  .faq-layout { grid-template-columns: 1fr; }.faq-intro { position: static; }.faq-intro > p { max-width: 620px; }
+  .insurance-final-cta { padding: 80px 0; }
+}
+@media (max-width: 767px) {
+  .insurance-section { padding: 69px 0; }
+  .insurance-hero-layout { padding-top: 60px; }
+  .insurance-hero h1 { font-size: clamp(2.9rem, 10vw, 4.1rem); }
+  .insurance-hero-copy > p { font-size: 16px; line-height: 1.75; }
+  .insurance-hero-trust { margin-top: 26px; gap: 10px 19px; }
+  .insurance-scene { height: 390px; transform: scale(.9); margin-top: -8px; }
+  .scene-center-card { min-height: 360px; width: 294px; }.scene-main-shield { width: 124px; height: 124px; margin-top: 33px; }
+  .scene-float-family { top: 52px; right: 3px; }.scene-float-income { bottom: 72px; left: 3px; }.scene-float-phone { bottom: 12px; right: 8px; }
+  .need-interactive { padding: 11px; border-radius: 21px; }.need-options { gap: 7px; }.need-choice { min-height: 74px; padding: 12px 9px; font-size: 12px; }.need-choice-arrow { display: none; }
+  .need-result { padding: 22px 19px; }
+  .insurance-products-grid { grid-template-columns: 1fr; max-width: 620px; margin-inline: auto; }.insurance-product-card { min-height: 0; padding: 27px; }.insurance-product-card p { min-height: 0; }
+  .insurance-heading { margin-bottom: 31px; }
+  .highlight-layout { grid-template-columns: 1fr; padding-top: 66px; padding-bottom: 68px; gap: 2px; }.highlight-illustration { min-height: 285px; transform: scale(.8); }
+  .highlight-copy h2 { font-size: clamp(2.05rem,8vw,3rem); }.highlight-copy p { font-size: 15px; }
+  .health-display { padding: 24px 20px; min-height: 0; }.health-mini-grid { margin: 25px 0; }.health-mini-grid > div { padding: 20px 14px; }
+  .insurance-steps-grid { grid-template-columns: 1fr; }.insurance-steps-grid article { min-height: 0; padding: 26px; }.insurance-steps-grid h3 { margin-top: 22px; }
+  .faq-items summary { font-size: 13px; padding: 20px 18px; }.faq-items details p { padding-left: 18px; padding-right: 18px; }
+  .insurance-final-cta { padding: 68px 0; }.insurance-final-cta .final-actions { min-width: 0; }
+}
+@media (max-width: 480px) {
+  .insurance-hero h1 { font-size: clamp(2.62rem, 11vw, 3.25rem); }
+  .insurance-hero-actions { flex-direction: column; align-items: stretch; gap: 15px; }.insurance-hero-actions .btn-text-light { justify-content: center; min-height: 40px; }
+  .insurance-scene { transform: scale(.73); width: 125%; left: -12.5%; height: 316px; }
+  .insurance-hero-bottom { font-size: 10px; }
+  .need-choice { min-height: 65px; font-size: 11px; gap: 8px; }.need-choice-icon { width: 31px; height: 31px; }.need-choice-icon .icon { width: 17px; height: 17px; }
+  .insurance-heading h2, .need-copy h2 { font-size: 2.15rem; }
+  .highlight-illustration { transform: scale(.67); height: 245px; min-height: 245px; }
+  .highlight-copy .btn-primary-fides { width: 100%; }
+  .health-mini-grid { grid-template-columns: 1fr 1fr; }.health-mini-grid strong { font-size: 12px; }
+  .page-seguros .floating-whats { right: 14px; bottom: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .page-seguros *, .page-seguros *::before, .page-seguros *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}
+
+
+
+/* ==========================================
+   NOVO HERO - FIDES SEGUROS
+   Identidade exclusiva da página de seguros
+   ========================================== */
+
+/* FUNDO PRINCIPAL */
+.page-seguros .insurance-hero--editorial {
+  color: #071e47;
+  background-color: #edf8fc;
+
+  background-image: url("../imagens/hero-seguros.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* REMOVER ELEMENTOS VISUAIS ANTIGOS */
+.page-seguros .insurance-hero--editorial::before {
+  content: none;
+}
+
+/* CONTEÚDO PRINCIPAL */
+.page-seguros .insurance-hero--editorial .insurance-hero-layout {
+  display: flex;
+  align-items: center;
+  gap: 0;
+
+  min-height: 655px;
+  padding-top: 70px;
+  padding-bottom: 75px;
+}
+
+/* ÁREA DOS TEXTOS */
+.page-seguros .insurance-hero--editorial .insurance-hero-copy {
+  width: min(54%, 630px);
+  padding-bottom: 0;
+}
+
+/* CAMINHO: INÍCIO / SEGUROS */
+.insurance-hero--editorial .insurance-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-bottom: 28px;
+
+  font-size: 12px;
+  font-weight: 700;
+  color: #5c7893;
+}
+
+.insurance-hero--editorial .insurance-breadcrumb a {
+  color: #406885;
+}
+
+/* IDENTIFICAÇÃO FIDES SEGUROS */
+.insurance-hero--editorial .insurance-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  padding: 9px 14px;
+  border: 1px solid #c5e5e4;
+  border-radius: 100px;
+
+  background: rgba(221, 250, 243, 0.82);
+  color: #126b79;
+
+  font-family: "Manrope", sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.11em;
+}
+
+.insurance-hero--editorial .insurance-label .icon {
+  width: 16px;
+  height: 16px;
+}
+
+/* TÍTULO */
+.page-seguros .insurance-hero--editorial h1 {
+  margin: 22px 0;
+  max-width: 655px;
+
+  color: #071e47;
+  font-size: clamp(2.9rem, 4.5vw, 4.7rem);
+  font-weight: 800;
+  line-height: 1.13;
+  letter-spacing: -0.06em;
+}
+
+/* PALAVRAS EM DESTAQUE */
+.page-seguros .insurance-hero--editorial h1 span {
+  display: block;
+  color: #1661c6;
+}
+
+/* DESCRIÇÃO */
+.page-seguros .insurance-hero--editorial .insurance-hero-copy > p {
+  max-width: 520px;
+
+  color: #4f647c;
+  font-size: 17px;
+  line-height: 1.72;
+}
+
+/* BOTÃO PRINCIPAL */
+.page-seguros .insurance-hero--editorial .btn-primary-fides {
+  background: #071e47;
+  color: #ffffff;
+  border-color: #071e47;
+}
+
+.page-seguros .insurance-hero--editorial .btn-primary-fides:hover {
+  background: #17457c;
+  color: #ffffff;
+}
+
+/* BOTÃO SECUNDÁRIO */
+.page-seguros .insurance-hero--editorial .btn-text-light {
+  color: #1357a4;
+}
+
+.page-seguros .insurance-hero--editorial .btn-text-light:hover {
+  color: #071e47;
+}
+
+/* DIFERENCIAIS */
+.page-seguros .insurance-hero--editorial .insurance-hero-trust span {
+  color: #526f86;
+}
+
+.page-seguros .insurance-hero--editorial .insurance-hero-trust .icon {
+  color: #118c7a;
+}
+
+/* IMAGEM MOBILE ESCONDIDA NO DESKTOP */
+.page-seguros .insurance-hero--editorial .insurance-hero-media {
+  display: none;
+}
+
+/* FAIXA INFERIOR */
+.page-seguros .insurance-hero--editorial .insurance-hero-bottom {
+  color: #607b91;
+  border-top: 1px solid rgba(7, 30, 71, 0.10);
+}
+
+.page-seguros .insurance-hero--editorial .insurance-hero-bottom a {
+  color: #175c9d;
+  border-color: #b2d6e5;
+}
+
+
+/* ==========================================
+   TABLETS E CELULARES
+   ========================================== */
+
+@media (max-width: 991px) {
+
+  /* Fundo claro sem foto atrás do texto */
+  .page-seguros .insurance-hero--editorial {
+    background-image: none;
+    background-color: #eef8fc;
+  }
+
+  .page-seguros .insurance-hero--editorial .insurance-hero-layout {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+
+    min-height: 0;
+    padding-top: 45px;
+    padding-bottom: 24px;
+  }
+
+  .page-seguros .insurance-hero--editorial .insurance-hero-copy {
+    width: 100%;
+    max-width: 700px;
+  }
+
+  /* Foto posicionada abaixo dos textos */
+  .page-seguros .insurance-hero--editorial .insurance-hero-media {
+    display: block;
+
+    width: 100%;
+    height: clamp(270px, 42vw, 420px);
+    margin-top: 35px;
+
+    border-radius: 22px;
+
+    background: #e1f5f9
+      url("../imagens/hero-seguros.png")
+      78% center / cover no-repeat;
+
+    box-shadow: 0 18px 38px rgba(12, 50, 85, 0.10);
+  }
+
+}
+
+
+/* ==========================================
+   CELULARES PEQUENOS
+   ========================================== */
+
+@media (max-width: 480px) {
+
+  .page-seguros .insurance-hero--editorial .insurance-hero-layout {
+    padding-top: 32px;
+    padding-bottom: 18px;
+  }
+
+  .page-seguros .insurance-hero--editorial h1 {
+    font-size: clamp(2.25rem, 10vw, 3.1rem);
+  }
+
+  .page-seguros .insurance-hero--editorial .insurance-hero-copy > p {
+    font-size: 15px;
+  }
+
+  .page-seguros .insurance-hero--editorial .insurance-hero-media {
+    height: 255px;
+    margin-top: 25px;
+    border-radius: 17px;
+    background-position: 80% center;
+  }
+
+}
+
+
+
+
+/* ==========================================
+   CARROSSEL DE LOGOS - FIDES SEGUROS
+   ========================================== */
+
+/* SEÇÃO PRINCIPAL */
+.fides-partners {
+  padding: 38px 0 45px;
+  background: #ffffff;
+  border-bottom: 1px solid #e6eaf1;
+}
+
+/* TÍTULO */
+.fides-partners-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.fides-partners-label {
+  display: block;
+  margin-bottom: 8px;
+
+  color: #2763e9;
+  font-family: "Manrope", sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+}
+
+.fides-partners-heading h2 {
+  color: #071e47;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(18px, 2vw, 25px);
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+/* ÁREA VISÍVEL DO CARROSSEL */
+.fides-partners-window {
+  width: 100%;
+  overflow: hidden;
+
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 6%,
+    #000 94%,
+    transparent
+  );
+
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 6%,
+    #000 94%,
+    transparent
+  );
+}
+
+/* ESTEIRA ANIMADA */
+.fides-partners-track {
+  --partners-gap: 18px;
+
+  display: flex;
+  align-items: center;
+  gap: var(--partners-gap);
+
+  width: max-content;
+
+  animation: fides-partners-scroll 35s linear infinite;
+}
+
+/* GRUPO DE LOGOS */
+.fides-partners-group {
+  display: flex;
+  align-items: center;
+  gap: var(--partners-gap);
+
+  flex: 0 0 auto;
+}
+
+/* CARD INDIVIDUAL */
+.fides-partners-logo {
+  width: 180px;
+  height: 90px;
+
+  flex: 0 0 180px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 17px 20px;
+
+  background: #f7faff;
+  border: 1px solid #e7edf5;
+  border-radius: 15px;
+}
+
+/* IMAGEM DO LOGO */
+.fides-partners-logo img {
+  display: block;
+
+  max-width: 100%;
+  max-height: 56px;
+
+  width: auto;
+  height: auto;
+
+  object-fit: contain;
+}
+
+/* MOVIMENTO CONTÍNUO */
+@keyframes fides-partners-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(
+      calc(-50% - var(--partners-gap) / 2)
+    );
+  }
+}
+
+/* PAUSAR AO PASSAR O MOUSE */
+.fides-partners-window:hover .fides-partners-track {
+  animation-play-state: paused;
+}
+
+/* ==========================================
+   RESPONSIVIDADE - CELULAR
+   ========================================== */
+
+@media (max-width: 767px) {
+
+  .fides-partners {
+    padding: 30px 0 35px;
+  }
+
+  .fides-partners-heading {
+    margin-bottom: 22px;
+  }
+
+  .fides-partners-heading h2 {
+    font-size: 19px;
+  }
+
+  .fides-partners-logo {
+    width: 145px;
+    height: 78px;
+    flex-basis: 145px;
+    padding: 13px;
+  }
+
+  .fides-partners-logo img {
+    max-height: 48px;
+  }
+
+  .fides-partners-track {
+    animation-duration: 28s;
+  }
+
+}
+
+/* ACESSIBILIDADE */
+@media (prefers-reduced-motion: reduce) {
+
+  .fides-partners-window {
+    overflow-x: auto;
+  }
+
+  .fides-partners-track {
+    animation: none;
+  }
+
+}
+
+

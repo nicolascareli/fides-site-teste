@@ -1,0 +1,2897 @@
+/* ============================================================
+   FIDES BENEFÍCIOS - FOLHA DE ESTILOS PRINCIPAL
+   Arquivo: css/style.css
+
+   ORGANIZAÇÃO:
+   01. Cores e configurações gerais
+   02. Menu principal e cabeçalho
+   03. Banner principal
+   04. Faixa de diferenciais
+   05. Apresentação dos benefícios
+   06. Como funciona
+   07. Cards dos planos
+   08. Acordeão dos benefícios
+   09. Segurança e confiança
+   10. Empresas e seguros
+   11. Rodapé e botões flutuantes
+   12. Responsividade (tablet e celular)
+   13. Acessibilidade
+   14. Novos botões do navbar
+
+   DICA: Ctrl + F e busque o nome da seção que quer editar.
+   ============================================================ */
+
+/* ============================================================
+   01. CORES E CONFIGURAÇÕES GERAIS
+   ============================================================ */
+:root {
+  --navy: #071e47;
+  --navy-2: #102d60;
+  --navy-3: #1b3e76;
+  --blue: #2763e9;
+  --blue-deep: #1b4ac6;
+  --cyan: #49d5e5;
+  --mint: #bdf8ef;
+  --ink: #142543;
+  --muted: #66748b;
+  --line: #e6eaf1;
+  --paper: #fff;
+  --soft: #f5f8fc;
+  --soft-blue: #edf4ff;
+  --shadow: 0 20px 65px rgba(11,37,81,.07);
+  --radius: 24px;
+  --content: 1180px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "DM Sans", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible, a:focus-visible, summary:focus-visible {
+  outline: 3px solid #67cde3;
+  outline-offset: 4px;
+}
+
+img {
+  max-width: 100%;
+}
+
+.container {
+  width: min(calc(100% - 48px), var(--content));
+  max-width: var(--content);
+  margin-inline: auto;
+  padding-inline: 0;
+}
+
+.svg-defs {
+  position: absolute;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 999;
+  top: -100px;
+  left: 24px;
+  background: #fff;
+  color: var(--navy);
+  padding: 12px 18px;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+
+.skip-link:focus {
+  top: 10px;
+}
+
+.section-pad {
+  padding: 104px 0;
+}
+
+section[id], article[id] {
+  scroll-margin-top: 98px;
+}
+
+h1,h2,h3,h4 {
+  font-family: Manrope, "DM Sans", Arial, sans-serif;
+  letter-spacing: -.047em;
+}
+
+h2 {
+  font-weight: 800;
+  font-size: clamp(2.15rem, 3.6vw, 3.55rem);
+  line-height: 1.17;
+  margin: 0;
+}
+
+h3 {
+  font-weight: 800;
+}
+
+p {
+  margin: 0;
+}
+
+.accent-text {
+  color: var(--blue);
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-family: Manrope, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .16em;
+  line-height: 1.5;
+}
+
+.eyebrow-light {
+  color: #b9e9fa;
+}
+
+.eyebrow-dark {
+  color: var(--blue);
+}
+
+.eyebrow-dot {
+  width: 7px;
+  height: 7px;
+  background: #57eee2;
+  border-radius: 99px;
+  box-shadow: 0 0 0 5px rgba(87,238,226,.13);
+}
+
+.section-heading {
+  max-width: 735px;
+  margin-bottom: 46px;
+}
+
+.section-heading h2 {
+  margin-top: 14px;
+}
+
+.section-heading p {
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.75;
+  margin-top: 18px;
+}
+
+.section-heading.centered {
+  text-align: center;
+  margin-inline: auto;
+  margin-bottom: 52px;
+}
+
+
+/* ============================================================
+   02. MENU PRINCIPAL E CABEÇALHO
+   ============================================================ */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(7,30,71,.99);
+  box-shadow: 0 9px 27px rgba(4,20,48,.07);
+}
+
+.header-inner {
+  min-height: 86px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+}
+
+.brand {
+  display: flex;
+  flex: none;
+  align-items: center;
+  min-width: 140px;
+  color: #fff;
+}
+
+.brand-img {
+  width: 139px;
+  height: auto;
+  max-height: 57px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.brand-fallback {
+  display: none;
+  flex-direction: column;
+  line-height: .93;
+  color: #fff;
+  letter-spacing: -.07em;
+}
+
+.brand-fallback strong {
+  font-size: 38px;
+  font-weight: 800;
+}
+
+.brand-fallback small {
+  font-size: 15px;
+  margin-left: 9px;
+  letter-spacing: -.02em;
+}
+
+.desktop-nav {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(16px,1.8vw,29px);
+}
+
+.desktop-nav > a {
+  position: relative;
+  color: #e0e7f2;
+  font-weight: 600;
+  font-size: 13px;
+  white-space: nowrap;
+  transition: color .2s;
+}
+
+.desktop-nav > a:not(.nav-insurance):hover {
+  color: #fff;
+}
+
+.desktop-nav > a:not(.nav-insurance)::after {
+  position: absolute;
+  content: "";
+  left: 0;
+  bottom: -12px;
+  height: 2px;
+  width: 0;
+  background: var(--cyan);
+  transition: width .2s;
+}
+
+.desktop-nav > a:not(.nav-insurance):hover::after {
+  width: 100%;
+}
+
+.nav-divider {
+  width: 1px;
+  height: 23px;
+  background: rgba(255,255,255,.2);
+}
+
+.desktop-nav > .nav-insurance {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 12px;
+  border: 1px solid rgba(126,230,245,.42);
+  border-radius: 99px;
+  color: #8eeaf3;
+}
+
+.desktop-nav > .nav-insurance .icon {
+  width: 15px;
+  height: 15px;
+}
+
+.desktop-nav > .nav-insurance:hover {
+  border-color: var(--cyan);
+  background: rgba(126,230,245,.1);
+  color: #fff;
+}
+
+.header-cta {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex: none;
+  padding: 13px 17px;
+  color: var(--navy);
+  background: #bdf8ef;
+  border-radius: 11px;
+  font-weight: 800;
+  font-size: 12px;
+  transition: background .2s, transform .2s;
+}
+
+.header-cta .icon {
+  width: 16px;
+  height: 16px;
+}
+
+.header-cta:hover {
+  transform: translateY(-2px);
+  color: var(--navy);
+  background: #e2fff9;
+}
+
+.menu-toggle {
+  display: none;
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(255,255,255,.23);
+  border-radius: 12px;
+  background: rgba(255,255,255,.05);
+  padding: 10px;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: column;
+}
+
+.menu-toggle span {
+  display: block;
+  height: 2px;
+  width: 21px;
+  border-radius: 2px;
+  background: white;
+  transition: transform .2s, opacity .2s;
+}
+
+.menu-toggle[aria-expanded="true"] span:first-child {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.menu-toggle[aria-expanded="true"] span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-toggle[aria-expanded="true"] span:last-child {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+.mobile-menu {
+  background: #0c2857;
+  padding: 12px 24px 24px;
+  border-top: 1px solid rgba(255,255,255,.08);
+}
+
+.mobile-menu[hidden] {
+  display: none !important;
+}
+
+.mobile-menu a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #e6eefc;
+  font-size: 15px;
+  padding: 12px 7px;
+  font-weight: 700;
+  border-bottom: 1px solid rgba(255,255,255,.09);
+}
+
+.mobile-menu a .icon {
+  width: 16px;
+  height: 16px;
+}
+
+.mobile-menu .mobile-menu-cta {
+  background: var(--mint);
+  border-radius: 11px;
+  justify-content: center;
+  color: var(--navy);
+  margin-top: 12px;
+  border: 0;
+}
+
+
+/* ============================================================
+   03. BANNER PRINCIPAL / HERO
+   ============================================================ */
+.hero {
+  position: relative;
+  background: radial-gradient(circle at 72% 22%, #1c447e 0, transparent 29%), linear-gradient(120deg,#071e47 11%,#0b2d60 67%,#102d60 100%);
+  color: #fff;
+  overflow: hidden;
+}
+
+.hero-halo {
+  position: absolute;
+  border: 1px solid rgba(96,212,244,.13);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hero-halo-one {
+  width: 600px;
+  height: 600px;
+  top: -340px;
+  right: -120px;
+}
+
+.hero-halo-two {
+  width: 770px;
+  height: 770px;
+  right: -280px;
+  top: -390px;
+}
+
+.hero-layout {
+  min-height: 630px;
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  gap: 45px;
+  align-items: center;
+  padding-top: 55px;
+  padding-bottom: 40px;
+  position: relative;
+}
+
+.hero-copy {
+  padding-bottom: 16px;
+  position: relative;
+  z-index: 2;
+}
+
+.hero h1 {
+  font-weight: 800;
+  font-size: clamp(3.35rem, 5.15vw, 5.15rem);
+  line-height: 1.095;
+  max-width: 700px;
+  margin: 20px 0 24px;
+  letter-spacing: -.062em;
+}
+
+.hero h1 em, .final-cta h2 em {
+  color: #8cf0e8;
+  font-weight: inherit;
+  font-style: normal;
+}
+
+.hero-lead {
+  max-width: 540px;
+  color: #c7d6e9;
+  font-size: 18px;
+  line-height: 1.82;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  margin-top: 31px;
+  flex-wrap: wrap;
+}
+
+.btn-primary-fides {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 17px;
+  min-height: 54px;
+  padding: 16px 21px;
+  background: var(--mint);
+  border: 1px solid transparent;
+  border-radius: 12px;
+  font-weight: 800;
+  font-size: 14px;
+  color: var(--navy);
+  box-shadow: 0 12px 36px rgba(0,20,37,.10);
+  transition: transform .2s, box-shadow .2s, background .2s;
+}
+
+.btn-primary-fides:hover {
+  color: var(--navy);
+  background: #dcfff9;
+  transform: translateY(-3px);
+  box-shadow: 0 20px 40px rgba(0,20,37,.16);
+}
+
+.btn-primary-fides .icon {
+  width: 19px;
+  height: 19px;
+}
+
+.btn-text-light {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.btn-text-light:hover {
+  color: #a5f4e9;
+}
+
+.btn-text-light .icon {
+  width: 17px;
+  height: 17px;
+}
+
+.hero-micro {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-top: 34px;
+  color: #9db5d2;
+  font-size: 12px;
+  flex-wrap: wrap;
+}
+
+.hero-micro .icon {
+  color: #7cf1e1;
+  width: 16px;
+  height: 16px;
+}
+
+.hero-micro > span {
+  color: #5f7b9d;
+}
+
+.hero-visual {
+  position: relative;
+  height: 500px;
+  min-width: 0;
+  display: grid;
+  place-items: center;
+}
+
+.hero-visual-orbit {
+  position: absolute;
+  width: 440px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at center,#2369bb 2%, #17447e 62%,rgba(20,74,134,0) 72%);
+  opacity: .95;
+}
+
+.hero-screen {
+  position: relative;
+  width: 78%;
+  max-width: 405px;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 36px 75px rgba(0,15,47,.33);
+  border: 7px solid rgba(255,255,255,.92);
+  transform: rotate(2deg);
+  background: #fff;
+}
+
+.screen-top {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  height: 49px;
+  background: #fff;
+  color: var(--ink);
+  padding: 0 16px;
+  font-weight: 800;
+  font-size: 11px;
+  letter-spacing: -.01em;
+}
+
+.screen-dot {
+  width: 8px;
+  height: 8px;
+  background: #40c7ad;
+  border-radius: 50%;
+}
+
+.screen-dots {
+  margin-left: auto;
+  color: #aeb9c8;
+  font-size: 15px;
+  letter-spacing: 1px;
+}
+
+.screen-photo {
+  position: relative;
+  min-height: 285px;
+  background: #e7efff url("https://fidesbeneficios.com.br/img/foto-telemedicina.png") center 42%/cover no-repeat;
+}
+
+.screen-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg,rgba(7,30,71,.17),transparent 35%);
+}
+
+.screen-bottom {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #f7faff;
+  padding: 13px 17px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #45617d;
+}
+
+.screen-bottom .icon {
+  width: 18px;
+  height: 18px;
+  margin-left: auto;
+  color: var(--blue);
+}
+
+.video-dot {
+  background: #40c7ad;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.floating-card {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 13px 16px;
+  background: rgba(255,255,255,.97);
+  border: 1px solid rgba(215,241,251,.8);
+  box-shadow: 0 15px 45px rgba(0,25,65,.18);
+  color: var(--ink);
+  border-radius: 15px;
+  z-index: 2;
+}
+
+.floating-card strong, .floating-card small {
+  display: block;
+}
+
+.floating-card strong {
+  font-weight: 800;
+  font-size: 12px;
+}
+
+.floating-card small {
+  font-size: 11px;
+  color: #6a7f98;
+  margin-top: 2px;
+}
+
+.floating-care {
+  left: -4px;
+  bottom: 73px;
+  transform: rotate(-3deg);
+}
+
+.floating-clock {
+  right: -1px;
+  top: 70px;
+  transform: rotate(4deg);
+}
+
+.floating-icon {
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+}
+
+.floating-icon .icon {
+  width: 18px;
+  height: 18px;
+}
+
+.floating-icon.mint {
+  background: #dbfcf5;
+  color: #16a18e;
+}
+
+.floating-icon.blue {
+  background: #e2eeff;
+  color: #2562cd;
+}
+
+.hero-signal {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #68edde;
+  box-shadow: 0 0 0 5px rgba(104,237,222,.12);
+}
+
+.hero-signal-1 {
+  left: 8%;
+  top: 17%;
+}
+
+.hero-signal-2 {
+  right: 4%;
+  bottom: 13%;
+}
+
+.hero-bottom {
+  position: relative;
+  min-height: 53px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-top: 1px solid rgba(255,255,255,.10);
+  color: #97bad5;
+  font-size: 11px;
+  letter-spacing: .015em;
+}
+
+.hero-bottom a {
+  color: #a1dfed;
+  display: grid;
+  place-items: center;
+}
+
+.hero-bottom .icon {
+  width: 19px;
+  height: 19px;
+}
+
+
+/* ============================================================
+   04. FAIXA DE DIFERENCIAIS
+   ============================================================ */
+.proof-strip {
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+}
+
+.proof-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+.proof-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 4px 22px;
+  border-right: 1px solid var(--line);
+}
+
+.proof-item:first-child {
+  padding-left: 0;
+}
+
+.proof-item:last-child {
+  border: 0;
+  padding-right: 0;
+}
+
+.proof-icon {
+  width: 41px;
+  height: 41px;
+  flex: none;
+  border-radius: 13px;
+  background: #e9f2ff;
+  display: grid;
+  place-items: center;
+  color: var(--blue);
+}
+
+.proof-icon .icon {
+  width: 20px;
+  height: 20px;
+}
+
+.proof-item strong, .proof-item small {
+  display: block;
+}
+
+.proof-item strong {
+  color: #263b57;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.proof-item small {
+  color: #8492a5;
+  font-size: 11px;
+  margin-top: 4px;
+  line-height: 1.35;
+}
+
+
+/* ============================================================
+   05. APRESENTAÇÃO DOS BENEFÍCIOS
+   ============================================================ */
+.story-grid {
+  display: grid;
+  grid-template-columns: .88fr 1.12fr;
+  align-items: center;
+  gap: 75px;
+}
+
+.story-intro h2 {
+  margin: 17px 0 23px;
+}
+
+.story-intro > p {
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.85;
+  max-width: 450px;
+}
+
+.inline-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 26px;
+  font-weight: 800;
+  color: var(--blue);
+  font-size: 14px;
+}
+
+.inline-link:hover {
+  color: var(--blue-deep);
+}
+
+.inline-link .icon {
+  width: 18px;
+  height: 18px;
+}
+
+.story-cards {
+  display: grid;
+  grid-template-columns: 1.05fr .85fr;
+  gap: 17px;
+  align-items: stretch;
+}
+
+.story-card {
+  border: 1px solid #e1eafb;
+  border-radius: var(--radius);
+  padding: 30px;
+  min-height: 310px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+
+.story-card-main {
+  background: #e9f1ff;
+}
+
+.story-card-accent {
+  background: #dbf8f2;
+  margin-top: 34px;
+  margin-bottom: -34px;
+}
+
+.little-tag {
+  color: #4c7bae;
+  font-size: 10px;
+  letter-spacing: .12em;
+  font-weight: 800;
+}
+
+.icon-tile {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  background: #fff;
+  color: var(--blue);
+  border-radius: 16px;
+  margin-top: 24px;
+  box-shadow: 0 8px 15px rgba(21,54,95,.05);
+}
+
+.story-card-accent .icon-tile {
+  margin-top: 13px;
+  color: #168e84;
+}
+
+.icon-tile .icon {
+  width: 25px;
+  height: 25px;
+}
+
+.story-card h3 {
+  font-size: 21px;
+  line-height: 1.35;
+  margin: 24px 0 11px;
+}
+
+.story-card p {
+  color: #566e86;
+  line-height: 1.65;
+  font-size: 13px;
+}
+
+
+/* ============================================================
+   06. COMO FUNCIONA
+   ============================================================ */
+.section-soft {
+  background: #f6f9fd;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.step-card {
+  position: relative;
+  min-height: 275px;
+  background: #fff;
+  border: 1px solid #e8eff8;
+  border-radius: 21px;
+  padding: 33px;
+  box-shadow: 0 13px 36px rgba(15,41,85,.025);
+}
+
+.step-number {
+  position: absolute;
+  right: 26px;
+  top: 21px;
+  font-family: Manrope, sans-serif;
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: -.08em;
+  color: #e1e9f5;
+}
+
+.step-icon {
+  display: grid;
+  place-items: center;
+  width: 62px;
+  height: 62px;
+  border-radius: 18px;
+  color: var(--blue);
+  background: #eaf1ff;
+}
+
+.step-icon .icon {
+  width: 28px;
+  height: 28px;
+}
+
+.step-card h3 {
+  font-size: 21px;
+  margin: 27px 0 10px;
+}
+
+.step-card p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+
+/* ============================================================
+   07. CARDS DOS PLANOS
+   ============================================================ */
+.plans-section {
+  background: #fff;
+}
+
+.plan-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 19px;
+}
+
+.plan-card {
+  position: relative;
+  border: 1px solid #e0e6f0;
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 37px 30px 32px;
+  box-shadow: 0 16px 50px rgba(22,46,91,.04);
+  transition: transform .25s, box-shadow .25s;
+}
+
+.plan-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow);
+}
+
+.plan-card.featured-plan {
+  border: 2px solid var(--blue);
+  box-shadow: 0 22px 65px rgba(30,89,221,.10);
+  padding: 36px 29px 31px;
+}
+
+.featured-badge {
+  position: absolute;
+  top: -17px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 17px;
+  border-radius: 100px;
+  background: var(--blue);
+  color: #fff;
+  font-size: 10px;
+  letter-spacing: .1em;
+  font-weight: 800;
+  white-space: nowrap;
+  box-shadow: 0 7px 17px rgba(39,99,233,.24);
+}
+
+.featured-badge .icon {
+  width: 13px;
+  height: 13px;
+}
+
+.plan-eyebrow {
+  color: var(--blue);
+  font-weight: 800;
+  font-size: 10px;
+  letter-spacing: .13em;
+}
+
+.plan-header h3 {
+  font-size: 28px;
+  margin: 12px 0 10px;
+  line-height: 1.23;
+}
+
+.plan-header p {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.6;
+  min-height: 41px;
+}
+
+.plan-price {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 5px;
+  margin: 30px 0 23px;
+}
+
+.plan-price > span:first-child {
+  width: 100%;
+  color: #8b97a6;
+  font-weight: 700;
+  font-size: 11px;
+}
+
+.plan-price strong {
+  font-family: Manrope, sans-serif;
+  font-weight: 800;
+  font-size: 37px;
+  letter-spacing: -.06em;
+  color: var(--navy);
+}
+
+.plan-price strong small {
+  font-size: 16px;
+  letter-spacing: -.02em;
+  margin-right: -5px;
+}
+
+.plan-price > span:last-child {
+  color: #7d8ba0;
+  font-size: 13px;
+}
+
+.btn-plan {
+  width: 100%;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 13px 15px;
+  border-radius: 11px;
+  font-size: 13px;
+  font-weight: 800;
+  transition: .2s;
+}
+
+.btn-plan .icon {
+  width: 17px;
+  height: 17px;
+}
+
+.btn-plan-outline {
+  color: var(--blue);
+  border: 1px solid #ccdafa;
+  background: #f7faff;
+}
+
+.btn-plan-outline:hover {
+  background: #e9f2ff;
+  color: var(--blue-deep);
+}
+
+.btn-plan-solid {
+  background: var(--blue);
+  border: 1px solid var(--blue);
+  color: #fff;
+}
+
+.btn-plan-solid:hover {
+  background: var(--blue-deep);
+  color: #fff;
+}
+
+.plan-rule {
+  height: 1px;
+  background: var(--line);
+  margin: 25px 0 20px;
+}
+
+.plan-includes {
+  color: #2e435f;
+  font-size: 12px;
+  font-weight: 800;
+  margin: 0 0 17px;
+}
+
+.plan-features {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+}
+
+.plan-features li {
+  display: flex;
+  align-items: start;
+  gap: 9px;
+  color: #5c6b80;
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+.plan-features li .icon {
+  width: 17px;
+  height: 17px;
+  flex: none;
+  color: #1aaf9e;
+  stroke-width: 2.3;
+  margin-top: 1px;
+}
+
+.plan-features li.feature-highlight {
+  color: var(--blue);
+  font-weight: 800;
+}
+
+.plans-disclaimer {
+  max-width: 790px;
+  margin: 26px auto 0;
+  text-align: center;
+  color: #8893a3;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+
+/* ============================================================
+   08. ACORDEÃO DOS BENEFÍCIOS
+   ============================================================ */
+.benefits-heading {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  align-items: end;
+  gap: 60px;
+  max-width: none;
+}
+
+.benefits-heading p {
+  margin: 0 0 4px;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: start;
+  gap: 18px;
+}
+
+.benefits-column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.benefit-item {
+  border: 1px solid #e5ebf3;
+  border-radius: 14px;
+  background: #fff;
+  overflow: hidden;
+  transition: border-color .2s, box-shadow .2s;
+}
+
+.benefit-item[open] {
+  border-color: #b7cbfa;
+  box-shadow: 0 9px 32px rgba(42,85,146,.06);
+}
+
+.benefit-item summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-height: 67px;
+  padding: 10px 19px;
+  cursor: pointer;
+}
+
+.benefit-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.benefit-bubble {
+  display: grid;
+  place-items: center;
+  width: 37px;
+  height: 37px;
+  flex: none;
+  border-radius: 10px;
+  background: #eff5ff;
+  color: var(--blue);
+}
+
+.benefit-bubble .icon {
+  width: 19px;
+  height: 19px;
+}
+
+.benefit-item summary strong {
+  font-family: Manrope, sans-serif;
+  letter-spacing: -.01em;
+  font-size: 13px;
+  font-weight: 800;
+  color: #233757;
+}
+
+.benefit-chevron {
+  margin-left: auto;
+  width: 17px;
+  height: 17px;
+  color: #8191a5;
+  transition: transform .2s;
+}
+
+.benefit-item[open] .benefit-chevron {
+  transform: rotate(180deg);
+  color: var(--blue);
+}
+
+.benefit-content {
+  padding: 0 20px 21px 69px;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.78;
+}
+
+.benefits-notice {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  border-radius: 13px;
+  background: #edf3fc;
+  padding: 19px 23px;
+  margin-top: 23px;
+}
+
+.benefits-notice .icon {
+  width: 20px;
+  height: 20px;
+  flex: none;
+  color: var(--blue);
+}
+
+.benefits-notice p {
+  font-size: 12px;
+  line-height: 1.75;
+  color: #5a6d86;
+}
+
+.benefits-notice strong {
+  color: #2d4664;
+}
+
+
+/* ============================================================
+   09. SEGURANÇA E CONFIANÇA
+   ============================================================ */
+.trust-layout {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 85px;
+  align-items: center;
+}
+
+.trust-copy h2 {
+  margin: 16px 0 20px;
+}
+
+.trust-copy > p {
+  max-width: 410px;
+  line-height: 1.8;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.trust-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px 45px;
+}
+
+.trust-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  background: #e8f4ff;
+  color: var(--blue);
+  border-radius: 14px;
+}
+
+.trust-icon .icon {
+  width: 22px;
+  height: 22px;
+}
+
+.trust-grid h3 {
+  font-size: 15px;
+  margin: 15px 0 8px;
+}
+
+.trust-grid p {
+  font-size: 12px;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+
+/* ============================================================
+   10. EMPRESAS E SEGUROS
+   ============================================================ */
+.universes-section {
+  background: #f6f9fd;
+}
+
+.section-heading-compact {
+  max-width: 880px;
+}
+
+.section-heading-compact p {
+  max-width: 720px;
+}
+
+.universe-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 21px;
+}
+
+.universe-card {
+  display: flex;
+  gap: 24px;
+  padding: 36px;
+  border-radius: 23px;
+  min-height: 284px;
+  align-items: start;
+  overflow: hidden;
+  position: relative;
+}
+
+.universe-card::before {
+  content: "";
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  border: 1px solid rgba(70,130,200,.12);
+  right: -135px;
+  bottom: -170px;
+}
+
+.universe-business {
+  background: #e6eefb;
+}
+
+.universe-insurance {
+  background: #102c61;
+}
+
+.universe-icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 56px;
+  height: 56px;
+  border-radius: 15px;
+  background: #fff;
+  color: var(--blue);
+}
+
+.universe-insurance .universe-icon {
+  background: #25497b;
+  color: #a6f2e9;
+}
+
+.universe-icon .icon {
+  width: 26px;
+  height: 26px;
+}
+
+.universe-card .little-tag {
+  display: inline-block;
+  margin: 5px 0 10px;
+}
+
+.universe-card h3 {
+  font-size: 25px;
+  line-height: 1.34;
+  max-width: 360px;
+  margin: 0 0 12px;
+}
+
+.universe-card p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #5b6d84;
+  max-width: 350px;
+}
+
+.universe-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 27px;
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--blue);
+}
+
+.universe-link:hover {
+  color: var(--blue-deep);
+}
+
+.universe-link .icon {
+  width: 17px;
+  height: 17px;
+}
+
+.universe-insurance .little-tag {
+  color: #74e9dd;
+}
+
+.universe-insurance h3 {
+  color: #fff;
+}
+
+.universe-insurance p {
+  color: #b9cbe3;
+}
+
+.universe-insurance .universe-link {
+  color: #a2f5e9;
+}
+
+.universe-insurance .universe-link:hover {
+  color: #fff;
+}
+
+
+/* ============================================================
+   11. CHAMADA FINAL, RODAPÉ E BOTÕES FLUTUANTES
+   ============================================================ */
+.final-cta {
+  background: #0b2859;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+.final-cta::after {
+  content: "";
+  position: absolute;
+  right: -150px;
+  top: -310px;
+  width: 620px;
+  height: 620px;
+  border: 1px solid rgba(144,227,245,.16);
+  border-radius: 50%;
+  box-shadow: 0 0 0 90px rgba(111,192,244,.028), 0 0 0 180px rgba(111,192,244,.02);
+}
+
+.final-inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+}
+
+.final-inner > div:first-child {
+  max-width: 720px;
+}
+
+.final-cta h2 {
+  font-size: clamp(2.2rem,3.7vw,3.9rem);
+  margin: 14px 0 20px;
+}
+
+.final-cta p {
+  color: #bfd1e8;
+  max-width: 620px;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.final-actions {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 22px;
+}
+
+.final-actions .btn-primary-fides {
+  min-width: 228px;
+  justify-content: space-between;
+}
+
+.site-footer {
+  background: #061a3a;
+  color: #dbe6f6;
+}
+
+.footer-top {
+  padding-top: 72px;
+  padding-bottom: 63px;
+  display: grid;
+  grid-template-columns: 1.8fr 1fr 1.25fr 1fr;
+  gap: 50px;
+}
+
+.footer-brand .brand {
+  margin: -10px 0 20px;
+}
+
+.footer-brand p {
+  font-size: 13px;
+  color: #91a8c9;
+  max-width: 265px;
+  line-height: 1.8;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 13px;
+}
+
+.footer-links h3 {
+  font-family: "DM Sans", Arial, sans-serif;
+  margin: 0 0 8px;
+  color: #fff;
+  letter-spacing: 0;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.footer-links a, .footer-links span {
+  font-size: 12px;
+  color: #9db0ca;
+  line-height: 1.5;
+}
+
+.footer-links a:hover {
+  color: #a6f6ec;
+}
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 24px;
+  padding-bottom: 26px;
+  border-top: 1px solid rgba(255,255,255,.1);
+  font-size: 11px;
+  color: #7188aa;
+}
+
+.floating-whats {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  position: fixed;
+  right: 23px;
+  bottom: 24px;
+  z-index: 90;
+  padding: 13px 17px;
+  border-radius: 99px;
+  background: #21b56f;
+  color: #fff;
+  box-shadow: 0 13px 30px rgba(5,92,55,.22);
+  font-size: 12px;
+  font-weight: 800;
+  transition: transform .2s;
+}
+
+.floating-whats:hover {
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+.floating-whats .icon {
+  width: 18px;
+  height: 18px;
+}
+
+.back-to-top {
+  position: fixed;
+  bottom: 85px;
+  right: 24px;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  background: #fff;
+  color: var(--navy);
+  border: 1px solid #d8e2f1;
+  border-radius: 50%;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: .2s;
+  z-index: 85;
+  box-shadow: 0 8px 23px rgba(3,36,80,.08);
+}
+
+.back-to-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.back-to-top .icon {
+  width: 19px;
+  height: 19px;
+}
+
+
+/* ============================================================
+   12. RESPONSIVIDADE - TABLET E CELULAR
+   ============================================================ */
+@media (max-width: 1180px) {
+  .desktop-nav {
+    gap: 14px;
+  }
+
+  .desktop-nav > a {
+    font-size: 12px;
+  }
+
+  .header-cta {
+    font-size: 11px;
+    padding: 12px 13px;
+  }
+
+  .brand-img {
+    width: 122px;
+  }
+
+  .brand {
+    min-width: 122px;
+  }
+
+  .hero h1 {
+    font-size: clamp(3.1rem, 5vw, 4.7rem);
+  }
+
+  .story-grid, .trust-layout {
+    gap: 48px;
+  }
+
+  .universe-card {
+    padding: 26px;
+    gap: 18px;
+  }
+
+  .universe-card h3 {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 991px) {
+  .section-pad {
+    padding: 80px 0;
+  }
+
+  .desktop-nav, .header-cta {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .header-inner {
+    min-height: 74px;
+  }
+
+  .hero-layout {
+    min-height: auto;
+    grid-template-columns: 1fr;
+    padding-top: 78px;
+    gap: 10px;
+  }
+
+  .hero-copy {
+    max-width: 750px;
+  }
+
+  .hero h1 {
+    font-size: clamp(3.1rem, 7vw, 5.1rem);
+    max-width: 700px;
+  }
+
+  .hero-visual {
+    max-width: 550px;
+    width: 100%;
+    height: 425px;
+    margin-inline: auto;
+  }
+
+  .hero-screen {
+    max-width: 390px;
+  }
+
+  .hero-visual-orbit {
+    width: 430px;
+  }
+
+  .floating-care {
+    left: 0;
+    bottom: 30px;
+  }
+
+  .floating-clock {
+    right: 8px;
+    top: 35px;
+  }
+
+  .proof-grid {
+    grid-template-columns: repeat(2,1fr);
+    gap: 15px 0;
+  }
+
+  .proof-item {
+    padding: 15px 20px;
+  }
+
+  .proof-item:first-child {
+    padding-left: 20px;
+  }
+
+  .proof-item:nth-child(2) {
+    border: 0;
+  }
+
+  .story-grid {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+
+  .story-intro {
+    max-width: 700px;
+  }
+
+  .story-cards {
+    max-width: 800px;
+  }
+
+  .trust-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .trust-copy {
+    max-width: 700px;
+  }
+
+  .footer-top {
+    grid-template-columns: 1.5fr 1fr;
+    gap: 45px;
+  }
+
+  .final-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 35px;
+  }
+
+  .final-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .plan-grid {
+    gap: 12px;
+  }
+
+  .plan-card {
+    padding: 33px 20px 27px;
+  }
+
+  .plan-card.featured-plan {
+    padding: 32px 19px 26px;
+  }
+
+  .plan-header h3 {
+    font-size: 24px;
+  }
+
+  .plan-price strong {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 767px) {
+  .container {
+    width: min(calc(100% - 36px),var(--content));
+  }
+
+  .section-pad {
+    padding: 68px 0;
+  }
+
+  h2 {
+    font-size: clamp(2rem, 8vw, 2.65rem);
+  }
+
+  .section-heading.centered {
+    margin-bottom: 34px;
+  }
+
+  .section-heading p {
+    font-size: 15px;
+  }
+
+  .header-inner {
+    min-height: 70px;
+  }
+
+  .brand-img {
+    width: 117px;
+  }
+
+  .hero-layout {
+    padding-top: 64px;
+    padding-bottom: 16px;
+  }
+
+  .hero h1 {
+    font-size: clamp(3rem, 11vw, 4.15rem);
+  }
+
+  .hero-lead {
+    font-size: 16px;
+    line-height: 1.78;
+  }
+
+  .hero-actions {
+    gap: 19px;
+  }
+
+  .hero-micro {
+    margin-top: 27px;
+    gap: 8px;
+    font-size: 11px;
+  }
+
+  .hero-visual {
+    height: 365px;
+  }
+
+  .hero-screen {
+    width: 73%;
+    border-width: 5px;
+  }
+
+  .screen-photo {
+    min-height: 230px;
+  }
+
+  .screen-top {
+    height: 40px;
+    font-size: 9px;
+  }
+
+  .screen-bottom {
+    font-size: 9px;
+  }
+
+  .floating-card {
+    padding: 9px 11px;
+    gap: 7px;
+  }
+
+  .floating-card strong {
+    font-size: 10px;
+  }
+
+  .floating-card small {
+    font-size: 9px;
+  }
+
+  .floating-icon {
+    height: 30px;
+    width: 30px;
+  }
+
+  .floating-icon .icon {
+    width: 16px;
+    height: 16px;
+  }
+
+  .hero-visual-orbit {
+    width: 355px;
+  }
+
+  .proof-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .proof-item {
+    align-items: flex-start;
+    gap: 10px;
+    padding: 8px 10px;
+  }
+
+  .proof-item:first-child {
+    padding-left: 10px;
+  }
+
+  .proof-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+  }
+
+  .proof-icon .icon {
+    width: 17px;
+    height: 17px;
+  }
+
+  .proof-item strong {
+    font-size: 11px;
+  }
+
+  .proof-item small {
+    font-size: 10px;
+  }
+
+  .story-cards {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .story-card {
+    min-height: 285px;
+    padding: 22px;
+  }
+
+  .story-card h3 {
+    font-size: 18px;
+  }
+
+  .story-card-accent {
+    margin-top: 26px;
+    margin-bottom: -26px;
+  }
+
+  .steps-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .step-card {
+    min-height: auto;
+    padding: 27px;
+  }
+
+  .step-card h3 {
+    margin-top: 20px;
+  }
+
+  .plan-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    max-width: 550px;
+    margin-inline: auto;
+  }
+
+  .plan-card, .plan-card.featured-plan {
+    padding: 33px 29px;
+  }
+
+  .plan-header p {
+    min-height: 0;
+  }
+
+  .featured-plan {
+    margin-top: 10px;
+  }
+
+  .benefits-heading {
+    display: block;
+  }
+
+  .benefits-heading p {
+    margin-top: 17px;
+  }
+
+  .benefits-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .benefits-column {
+    gap: 12px;
+  }
+
+  .benefit-content {
+    padding-left: 19px;
+  }
+
+  .trust-grid {
+    gap: 28px 22px;
+  }
+
+  .universe-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .universe-card {
+    min-height: auto;
+    padding: 28px;
+  }
+
+  .footer-top {
+    padding-top: 56px;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 2.85rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn-text-light {
+    justify-content: center;
+    min-height: 40px;
+  }
+
+  .hero-micro > span {
+    display: none;
+  }
+
+  .hero-visual {
+    height: 325px;
+  }
+
+  .hero-visual-orbit {
+    width: 285px;
+  }
+
+  .hero-screen {
+    width: 75%;
+  }
+
+  .screen-photo {
+    min-height: 180px;
+  }
+
+  .floating-clock {
+    right: -4px;
+    top: 21px;
+  }
+
+  .floating-care {
+    left: -5px;
+    bottom: 26px;
+  }
+
+  .hero-bottom {
+    min-height: 47px;
+  }
+
+  .proof-grid {
+    gap: 0;
+    padding-top: 18px;
+    padding-bottom: 18px;
+  }
+
+  .proof-item {
+    padding: 14px 7px;
+  }
+
+  .proof-item:first-child {
+    padding-left: 7px;
+  }
+
+  .proof-item:nth-child(1), .proof-item:nth-child(2) {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .story-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .story-card {
+    min-height: auto;
+  }
+
+  .story-card-accent {
+    margin: 0;
+  }
+
+  .story-card h3 {
+    max-width: 350px;
+  }
+
+  .trust-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .universe-card {
+    gap: 16px;
+    padding: 23px;
+  }
+
+  .universe-icon {
+    width: 43px;
+    height: 43px;
+  }
+
+  .universe-icon .icon {
+    width: 22px;
+    height: 22px;
+  }
+
+  .universe-card h3 {
+    font-size: 21px;
+  }
+
+  .universe-card .little-tag {
+    font-size: 9px;
+  }
+
+  .final-actions {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 21px;
+  }
+
+  .final-actions .btn-text-light {
+    justify-content: center;
+  }
+
+  .footer-top {
+    gap: 35px 17px;
+  }
+
+  .floating-whats {
+    bottom: 15px;
+    right: 15px;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .floating-whats .icon {
+    width: 23px;
+    height: 23px;
+  }
+
+  .floating-whats span {
+    display: none;
+  }
+
+  .back-to-top {
+    bottom: 75px;
+    right: 18px;
+  }
+}
+
+
+/* ============================================================
+   13. ACESSIBILIDADE - MOVIMENTO REDUZIDO
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+
+/* ============================================================
+   14. BOTÕES DO NAVBAR: ÁREA DO CLIENTE E QUERO CADASTRAR
+   ============================================================ */
+/* Desktop */
+.header-cta.header-client-cta {
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: none;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+/* Efeito ao passar o mouse */
+.header-cta.header-client-cta:hover {
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.65);
+  transform: translateY(-2px);
+}
+
+/* Mobile */
+.mobile-menu-cta.mobile-client-cta {
+  background: transparent;
+  color: #e6eefc;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: none;
+  text-decoration: none;
+}
+
+.mobile-menu-cta.mobile-client-cta:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* Acomoda os dois botões do cabeçalho em notebooks sem mudar a estrutura HTML */
+@media (min-width: 992px) and (max-width: 1180px) {
+  .header-inner {
+    gap: 12px;
+  }
+
+  .desktop-nav {
+    gap: 9px;
+  }
+
+  .header-cta {
+    padding: 11px 12px;
+  }
+}
+
+
+
+/* ==========================================
+   TARJA FIDES PARA EMPRESAS
+   Identidade: Azul-marinho + Verde-menta
+   ========================================== */
+
+/* Espaçamento da seção */
+.fides-b2b-strip {
+  background: #ffffff;
+  padding: 26px 0;
+}
+
+/* Card principal */
+.fides-b2b-banner {
+  display: grid;
+  grid-template-columns: 54px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 22px;
+
+  padding: 25px 30px;
+
+  background: linear-gradient(
+    110deg,
+    #e8f8f5 0%,
+    #eff7ff 65%,
+    #f6faff 100%
+  );
+
+  border: 1px solid #dceaf2;
+  border-radius: 20px;
+
+  box-shadow: 0 12px 35px rgba(7, 30, 71, 0.04);
+}
+
+/* Ícone azul-marinho */
+.fides-b2b-icon {
+  width: 54px;
+  height: 54px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #071e47;
+  border-radius: 15px;
+  color: #bdf8ef;
+}
+
+.fides-b2b-icon .icon {
+  width: 26px;
+  height: 26px;
+}
+
+/* Textos */
+.fides-b2b-text {
+  min-width: 0;
+}
+
+.fides-b2b-label {
+  display: block;
+  margin-bottom: 7px;
+
+  font-family: "Manrope", sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+
+  color: #2763e9;
+}
+
+.fides-b2b-text h2 {
+  margin: 0 0 6px;
+
+  font-family: "Manrope", sans-serif;
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: -0.03em;
+
+  color: #071e47;
+}
+
+.fides-b2b-text p {
+  margin: 0;
+
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  line-height: 1.7;
+
+  color: #66748b;
+}
+
+/* Botão */
+.fides-b2b-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  min-height: 48px;
+  padding: 13px 20px;
+
+  background: #071e47;
+  border-radius: 12px;
+
+  color: #ffffff;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 800;
+  white-space: nowrap;
+  text-decoration: none;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.fides-b2b-button .icon {
+  width: 17px;
+  height: 17px;
+  color: #bdf8ef;
+}
+
+/* Efeito hover */
+.fides-b2b-button:hover {
+  background: #174078;
+  color: #ffffff;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 10px 24px rgba(7, 30, 71, 0.15);
+}
+
+/* ==========================================
+   RESPONSIVIDADE - TABLETS E CELULARES
+   ========================================== */
+
+@media (max-width: 991px) {
+
+  .fides-b2b-banner {
+    grid-template-columns: 54px minmax(0, 1fr);
+    gap: 16px;
+    padding: 24px;
+  }
+
+  .fides-b2b-button {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .fides-b2b-strip {
+    padding: 20px 0;
+  }
+
+  .fides-b2b-banner {
+    padding: 22px 18px;
+    gap: 14px;
+  }
+
+  .fides-b2b-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+  }
+
+  .fides-b2b-icon .icon {
+    width: 23px;
+    height: 23px;
+  }
+
+  .fides-b2b-text h2 {
+    font-size: 16px;
+  }
+
+  .fides-b2b-text p {
+    font-size: 12px;
+  }
+
+  .fides-b2b-button {
+    font-size: 13px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .fides-b2b-button {
+    transition: none;
+  }
+
+  .fides-b2b-button:hover {
+    transform: none;
+  }
+
+}
+
+
+
+
+/* ==========================================
+   15. CARROSSEL PRINCIPAL DA FIDES
+   ========================================== */
+
+/* CONTAINER DO CARROSSEL */
+
+.fides-carousel-section {
+  width: 100%;
+  background: #071e47;
+}
+
+.fides-carousel {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+
+/* ==========================================
+   IMAGENS DE FUNDO DOS BANNERS
+   ========================================== */
+
+.fides-carousel .fides-slide {
+  min-height: 620px;
+
+  background-color: #071e47;
+
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(7, 30, 71, 0.35) 0%,
+      rgba(7, 30, 71, 0.15) 45%,
+      rgba(7, 30, 71, 0) 75%
+    ),
+    var(--slide-image);
+
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
+
+/* ==========================================
+   POSICIONAMENTO DO CONTEÚDO
+   ========================================== */
+
+.fides-slide-content {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  align-items: center;
+
+  min-height: 620px;
+
+  padding-top: 75px;
+  padding-bottom: 95px;
+}
+
+.fides-slide-copy {
+  width: 100%;
+  max-width: 640px;
+
+  color: #ffffff;
+}
+
+
+/* ==========================================
+   IDENTIFICAÇÃO DE CADA BANNER
+   ========================================== */
+
+.fides-slide-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  font-family: "Manrope", sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+
+  color: #bdf8ef;
+}
+
+.fides-slide-dot {
+  width: 8px;
+  height: 8px;
+
+  background: #64efdc;
+  border-radius: 50%;
+
+  box-shadow: 0 0 0 5px rgba(100, 239, 220, 0.12);
+}
+
+
+/* ==========================================
+   TÍTULOS E TEXTOS
+   ========================================== */
+
+.fides-slide-copy h1,
+.fides-slide-copy h2 {
+  margin: 22px 0 24px;
+
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(3rem, 5vw, 4.8rem);
+  font-weight: 800;
+
+  line-height: 1.12;
+  letter-spacing: -0.055em;
+
+  color: #ffffff;
+}
+
+/* Destaque verde-menta */
+
+.fides-slide-copy h1 span,
+.fides-slide-copy h2 span {
+  color: #8cf0e8;
+}
+
+/* Descrição */
+
+.fides-slide-copy p {
+  max-width: 530px;
+
+  font-family: "DM Sans", sans-serif;
+  font-size: 17px;
+  line-height: 1.85;
+
+  color: #d0dfef;
+}
+
+
+/* ==========================================
+   BOTÕES DOS BANNERS
+   ========================================== */
+
+.fides-slide-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: 25px;
+  margin-top: 32px;
+}
+
+
+/* ==========================================
+   INDICADORES INFERIORES
+   ========================================== */
+
+.fides-carousel-indicators {
+  bottom: 22px;
+  gap: 9px;
+  z-index: 5;
+}
+
+.fides-carousel-indicators button {
+  width: 30px !important;
+  height: 5px !important;
+
+  border: 0 !important;
+  border-radius: 10px !important;
+
+  background-color: #ffffff !important;
+  opacity: 0.35;
+}
+
+.fides-carousel-indicators button.active {
+  opacity: 1;
+  background-color: #8cf0e8 !important;
+}
+
+
+/* ==========================================
+   SETAS DO CARROSSEL
+   ========================================== */
+
+.fides-carousel-control {
+  width: 44px;
+  height: 44px;
+
+  top: 50%;
+  bottom: auto;
+
+  transform: translateY(-50%);
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+
+  background: rgba(7, 30, 71, 0.45);
+  opacity: 0.85;
+}
+
+.fides-carousel-control:hover {
+  opacity: 1;
+  background: rgba(7, 30, 71, 0.75);
+}
+
+.fides-carousel .carousel-control-prev {
+  left: 15px;
+}
+
+.fides-carousel .carousel-control-next {
+  right: 15px;
+}
+
+.fides-carousel-control .carousel-control-prev-icon,
+.fides-carousel-control .carousel-control-next-icon {
+  width: 17px;
+  height: 17px;
+}
+
+
+/* ==========================================
+   RESPONSIVIDADE - TABLET
+   ========================================== */
+
+@media (max-width: 991px) {
+
+  .fides-carousel .fides-slide,
+  .fides-slide-content {
+    min-height: 560px;
+  }
+
+  .fides-slide-copy {
+    max-width: 580px;
+  }
+
+  .fides-slide-copy h1,
+  .fides-slide-copy h2 {
+    font-size: clamp(2.8rem, 6vw, 4rem);
+  }
+
+  .fides-carousel-control {
+    display: none;
+  }
+
+}
+
+
+/* ==========================================
+   RESPONSIVIDADE - CELULAR
+   ========================================== */
+
+@media (max-width: 767px) {
+
+  .fides-carousel .fides-slide {
+    min-height: 590px;
+
+    background-image:
+      linear-gradient(
+        90deg,
+        rgba(7, 30, 71, 0.94) 0%,
+        rgba(7, 30, 71, 0.79) 50%,
+        rgba(7, 30, 71, 0.58) 100%
+      ),
+      var(--slide-image);
+
+    background-position: 68% center;
+  }
+
+  .fides-slide-content {
+    min-height: 590px;
+
+    padding-top: 65px;
+    padding-bottom: 105px;
+  }
+
+  .fides-slide-copy h1,
+  .fides-slide-copy h2 {
+    font-size: clamp(2.4rem, 9vw, 3.5rem);
+    line-height: 1.16;
+  }
+
+  .fides-slide-copy p {
+    font-size: 15px;
+    line-height: 1.75;
+  }
+
+  .fides-slide-actions {
+    gap: 20px;
+  }
+
+  .fides-slide-actions .btn-primary-fides {
+    width: 100%;
+  }
+
+  .fides-carousel-indicators {
+    bottom: 15px;
+  }
+
+}
+
+
+/* ==========================================
+   ACESSIBILIDADE
+   ========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .fides-carousel .carousel-item {
+    transition: none !important;
+  }
+
+}
+
+
+/* ==========================================
+   16. CORREÇÃO DA ALTURA DO CARROSSEL
+   Todos os banners com o mesmo tamanho
+   ========================================== */
+
+/* DESKTOP */
+.fides-carousel .carousel-inner {
+  height: 620px;
+}
+
+/* Todos os slides ocupam a mesma altura */
+.fides-carousel .fides-slide {
+  height: 100%;
+  min-height: 0;
+}
+
+/* Conteúdo centralizado verticalmente */
+.fides-carousel .fides-slide-content {
+  height: 100%;
+  min-height: 0;
+
+  display: flex;
+  align-items: center;
+}
+
+/* ==========================================
+   TABLETS
+   ========================================== */
+
+@media (min-width: 768px) and (max-width: 991px) {
+
+  .fides-carousel .carousel-inner {
+    height: 620px;
+  }
+
+}
+
+/* ==========================================
+   CELULARES
+   ========================================== */
+
+@media (max-width: 767px) {
+
+  .fides-carousel .carousel-inner {
+    height: 700px;
+  }
+
+}
+

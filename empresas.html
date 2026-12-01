@@ -1,0 +1,798 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0A1F54">
+  <meta name="description" content="Fides para Empresas: saúde corporativa, benefícios modulares, apoio ao bem-estar e orientação em iniciativas relacionadas à NR-1. Simule cenários e solicite uma proposta.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fides para Empresas | Pessoas bem cuidadas, negócios mais fortes">
+  <meta property="og:description" content="Soluções em saúde e benefícios para o seu time, com atendimento consultivo e simulação de impacto financeiro.">
+  <meta property="og:url" content="https://fidesbeneficios.com.br/empresas.html">
+  <link rel="canonical" href="https://fidesbeneficios.com.br/empresas.html">
+  <title>Fides para Empresas | Pessoas bem cuidadas, negócios mais fortes</title>
+
+  <!-- Fonts and Bootstrap -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Shared site CSS first; business page overrides second. -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/empresas.css">
+</head>
+
+<body class="page-empresas">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ======================================================
+       SVG ICONS USED ONLY BY THIS PAGE
+       ====================================================== -->
+  <svg class="svg-defs" aria-hidden="true" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24">
+      <path d="M12 2 20 6v5c0 5.5-3.5 8.5-8 11-4.5-2.5-8-5.5-8-11V6z"/>
+      <path d="m8.5 12 2.4 2.4 4.6-4.8"/>
+    </symbol>
+    <symbol id="i-building" viewBox="0 0 24 24">
+      <rect x="4" y="3" width="16" height="18" rx="2"/>
+      <path d="M9 21v-5h6v5M8 7h2m4 0h2M8 11h2m4 0h2"/>
+    </symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24">
+      <path d="M20.4 5.8a5.6 5.6 0 0 0-7.9 0L12 6.3l-.5-.5a5.6 5.6 0 0 0-7.9 7.9L12 22l8.4-8.3a5.6 5.6 0 0 0 0-7.9z"/>
+    </symbol>
+    <symbol id="i-users" viewBox="0 0 24 24">
+      <circle cx="8.5" cy="8.5" r="3.2"/>
+      <path d="M2 20v-2a6.5 6.5 0 0 1 13 0v2zM17.5 5.5a3 3 0 0 1 0 6m1.2 2a5.8 5.8 0 0 1 3.3 5.3V20h-4"/>
+    </symbol>
+    <symbol id="i-medical" viewBox="0 0 24 24">
+      <path d="M9 3H7a2 2 0 0 0-2 2v5a5 5 0 0 0 10 0V5a2 2 0 0 0-2-2h-2"/>
+      <path d="M10 15v1a5 5 0 0 0 10 0v-3"/>
+      <circle cx="20" cy="11" r="2"/>
+    </symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24">
+      <path d="M4 5a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H9l-5 4V5z"/>
+      <path d="M8 8h8m-8 4h6"/>
+    </symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24">
+      <rect x="2.5" y="7" width="19" height="14" rx="2"/>
+      <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M2.5 12h19M10 12v2h4v-2"/>
+    </symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M7 16l4-5 3 2 5-7"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 2h8l5 5v15H6zM14 2v5h5M9 12h6m-6 4h6"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="11" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 2 2.8 7.2L22 12l-7.2 2.8L12 22l-2.8-7.2L2 12l7.2-2.8z"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24">
+      <path d="M20.1 12A8.1 8.1 0 0 1 8.2 19.1L3 20.5l1.4-5A8.1 8.1 0 1 1 20.1 12z"/>
+      <path d="M8.2 8.5c-.5 2.2 3.3 6.2 5.7 6.8.7.2 1.4-.4 1.8-1.2l-1.7-1-1 1c-1.4-.6-2.4-1.6-3-3l1-1-1-1.7c-.7-.4-1.4-.5-1.8.1z"/>
+    </symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5m-7 7 7-7 7 7"/></symbol>
+  </svg>
+
+  <!-- ======================================================
+       01. SHARED NAVBAR / BUSINESS PAGE ACTIVE
+       ====================================================== -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Fides Benefícios - página inicial">
+        <!-- This logo is included in the package to avoid path errors. -->
+        <img class="brand-img" src="imagens/Logo-Fides-Beneficios-white(10).png" alt="Fides Benefícios" width="141" height="78">
+        <span class="brand-fallback" aria-hidden="true"><strong>fides</strong><small>Benefícios</small></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="index.html">Para você</a>
+        <a href="#solucoes">Soluções</a>
+        <a href="#nr1">NR-1</a>
+        <a href="#simulador">Simulador</a>
+        <a href="seguros.html">Seguros</a>
+        <a class="nav-insurance emp-nav-active" href="empresas.html" aria-current="page">
+          <svg class="icon" aria-hidden="true"><use href="#i-building"/></svg>
+          Empresas
+        </a>
+      </nav>
+
+      <a class="header-cta emp-header-cta" href="#proposta">
+        Solicitar proposta
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Menu para celular" hidden>
+      <a href="index.html">Para você</a>
+      <a href="empresas.html" aria-current="page">Empresas</a>
+      <a href="#solucoes">Nossas soluções</a>
+      <a href="#nr1">NR-1 e saúde mental</a>
+      <a href="#simulador">Simulador financeiro</a>
+      <a href="seguros.html">Fides Seguros</a>
+      <a class="mobile-menu-cta" href="#proposta">Solicitar proposta <svg class="icon"><use href="#i-arrow"/></svg></a>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ====================================================
+         02. EXECUTIVE HERO - NO CAROUSEL, NO STOCK HERO PHOTO
+         ==================================================== -->
+    <section class="emp-hero" aria-labelledby="emp-hero-title">
+      <div class="container emp-hero__grid">
+        <div class="emp-hero__copy">
+          <div class="emp-breadcrumb"><a href="index.html">Início</a><span>/</span><strong>Empresas</strong></div>
+          <span class="emp-eyebrow emp-eyebrow--light"><span class="emp-eyebrow-dot"></span> FIDES PARA EMPRESAS</span>
+          <h1 id="emp-hero-title">Pessoas bem cuidadas.<br><em>Negócios mais fortes.</em></h1>
+          <p class="emp-hero__lead">Saúde corporativa, benefícios e iniciativas de bem-estar em uma proposta que acompanha o tamanho e as necessidades da sua equipe.</p>
+          <div class="emp-hero__buttons">
+            <a class="emp-btn emp-btn--mint" href="#proposta">Solicitar proposta <svg class="icon"><use href="#i-arrow"/></svg></a>
+            <a class="emp-text-link" href="#simulador">Explorar o simulador <svg class="icon"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="emp-hero__meta">
+            <span><svg class="icon"><use href="#i-check"/></svg> Soluções modulares</span>
+            <span><svg class="icon"><use href="#i-check"/></svg> Atendimento consultivo</span>
+          </div>
+        </div>
+
+        <!-- Decorative process dashboard, not real client data. -->
+        <div class="emp-dashboard" aria-label="Ilustração do planejamento de benefícios corporativos">
+          <div class="emp-dashboard__header">
+            <span class="emp-dashboard__mark"><svg class="icon"><use href="#i-building"/></svg></span>
+            <div><small>FIDES EMPRESAS</small><strong>Um plano para o seu time</strong></div>
+            <span class="emp-dashboard__decor" aria-hidden="true"><span></span><span></span><span></span></span>
+          </div>
+          <div class="emp-dashboard__title">Cuidado que faz parte da gestão.</div>
+          <p class="emp-dashboard__subtitle">Escolha os módulos conforme a realidade da empresa.</p>
+          <div class="emp-dashboard__modules">
+            <div class="emp-module">
+              <span class="emp-module__icon">
+                <svg class="icon">
+                  <use href="#i-medical"/>
+                </svg>
+              </span>
+              <span>
+                <strong>Saúde</strong>
+                <small>Telemedicina e rede de atendimento</small>
+              </span>
+              <span class="emp-module__status">01</span>
+            </div>
+            <div class="emp-module">
+              <span class="emp-module__icon">
+                <svg class="icon">
+                  <use href="#i-heart"/>
+                </svg>
+              </span>
+              <span>
+                <strong>Bem-estar</strong>
+                <small>Apoio psicológico e prevenção</small>
+              </span>
+              <span class="emp-module__status">02</span>
+            </div>
+            <div class="emp-module">
+              <span class="emp-module__icon">
+                <svg class="icon">
+                  <use href="#i-shield"/>
+                </svg>
+              </span>
+              <span>
+                <strong>Proteção</strong>
+                <small>Assistências e coberturas elegíveis</small>
+              </span>
+              <span class="emp-module__status">03</span>
+            </div>
+          </div>
+          <div class="emp-dashboard__bottom">
+            <span class="emp-pulse">
+              <span>
+              </span> Planejamento personalizado</span>
+            <svg class="icon">
+              <use href="#i-arrow"/>
+            </svg>
+          </div>
+          <div class="emp-dashboard__stamp" aria-hidden="true"><svg class="icon"><use href="#i-spark"/></svg> Foco em pessoas</div>
+        </div>
+      </div>
+      <div class="emp-hero__line" aria-hidden="true"></div>
+    </section>
+
+    <!-- ====================================================
+         03. QUICK VALUE BAR
+         ==================================================== -->
+    <section class="emp-value-bar" aria-label="Como a Fides ajuda empresas">
+      <div class="container emp-value-bar__grid">
+        <div>
+          <span class="emp-value-bar__symbol">01</span>
+          <strong>Escuta e diagnóstico</strong>
+          <small>Entendemos o cenário da equipe</small>
+        </div>
+        <div><span class="emp-value-bar__symbol">02</span><strong>Solução sob medida</strong><small>Módulos conforme a necessidade</small></div>
+        <div><span class="emp-value-bar__symbol">03</span><strong>Orientação próxima</strong><small>Clareza para o próximo passo</small></div>
+      </div>
+    </section>
+
+    <!-- ====================================================
+         04. CORPORATE CHALLENGES
+         ==================================================== -->
+    <section class="emp-section emp-challenges" id="desafios">
+      <div class="container">
+        <div class="emp-section-header emp-section-header--split">
+          <div><span class="emp-eyebrow">O DESAFIO É REAL</span><h2>Investir em pessoas também é <span>cuidar do negócio.</span></h2></div>
+          <p>Pequenas e médias empresas enfrentam escolhas difíceis todos os dias. Nossa proposta é tornar o cuidado mais acessível e a gestão mais clara.</p>
+        </div>
+        <div class="emp-challenges__grid">
+          <article class="emp-challenge-card">
+            <span class="emp-card-index">01 / SAÚDE</span>
+            <span class="emp-card-icon">
+              <svg class="icon">
+                <use href="#i-medical"/>
+              </svg>
+            </span>
+            <h3>Quando o time precisa de atendimento</h3>
+            <p>O acesso à saúde é um fator importante na experiência dos colaboradores e na rotina da empresa.</p>
+          </article>
+          <article class="emp-challenge-card">
+            <span class="emp-card-index">02 / PESSOAS</span>
+            <span class="emp-card-icon">
+              <svg class="icon">
+                <use href="#i-users"/>
+              </svg>
+            </span>
+            <h3>Quando a rotatividade pesa no caixa</h3>
+            <p>Contratação, treinamento e perda de produtividade podem gerar custos relevantes na operação.</p>
+          </article>
+          <article class="emp-challenge-card">
+            <span class="emp-card-index">03 / PREVENÇÃO</span>
+            <span class="emp-card-icon">
+              <svg class="icon">
+                <use href="#i-shield"/>
+              </svg>
+            </span>
+            <h3>Quando o bem-estar pede atenção</h3>
+            <p>A gestão de riscos e o cuidado com a saúde mental exigem processos adequados ao contexto de trabalho.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================
+         05. SOLUTIONS - SOURCE: ORIGINAL CORPORATE PAGE
+         ==================================================== -->
+    <section class="emp-section emp-solutions" id="solucoes">
+      <div class="container">
+        <div class="emp-section-header emp-section-header--center">
+          <span class="emp-eyebrow">UM ECOSSISTEMA, DIFERENTES NECESSIDADES</span>
+          <h2>O que sua empresa precisa <span>pode estar aqui.</span>
+          </h2>
+          <p>Combinamos possibilidades de cuidado e benefícios em propostas modulares. Os serviços disponíveis dependem da contratação e das condições de cada produto.</p>
+        </div>
+        <div class="emp-solutions__grid">
+          <article class="emp-solution-card emp-solution-card--lead">
+            <div class="emp-solution-icon">
+              <svg class="icon">
+                <use href="#i-medical"/>
+              </svg>
+            </div>
+            <span>01 / SAÚDE</span>
+            <h3>Telemedicina para colaboradores</h3>
+            <p>Atendimento remoto para ampliar as possibilidades de cuidado no dia a dia.</p>
+            <a href="#proposta">Incluir na proposta <svg class="icon">
+                <use href="#i-arrow"/>
+              </svg>
+            </a>
+          </article>
+          <article class="emp-solution-card">
+            <div class="emp-solution-icon">
+              <svg class="icon">
+                <use href="#i-heart"/>
+              </svg>
+            </div>
+            <span>02 / BEM-ESTAR</span>
+            <h3>Apoio psicológico</h3>
+            <p>Soluções de acolhimento e suporte em saúde mental, conforme o escopo contratado.</p>
+            <a href="#proposta">Saiba mais <svg class="icon">
+                <use href="#i-arrow"/>
+              </svg>
+            </a>
+          </article>
+          <article class="emp-solution-card">
+            <div class="emp-solution-icon">
+              <svg class="icon">
+                <use href="#i-building"/>
+              </svg>
+            </div>
+            <span>03 / REDE</span>
+            <h3>Consultas e exames</h3>
+            <p>Acesso à rede credenciada com condições de atendimento e descontos previstos no produto.</p>
+            <a href="#proposta">Saiba mais <svg class="icon">
+                <use href="#i-arrow"/>
+              </svg>
+            </a>
+          </article>
+          <article class="emp-solution-card">
+            <div class="emp-solution-icon">
+              <svg class="icon">
+                <use href="#i-shield"/>
+              </svg>
+            </div>
+            <span>04 / PROTEÇÃO</span>
+            <h3>Seguros e assistências</h3>
+            <p>Alternativas de proteção, assistências e benefícios complementares conforme elegibilidade.</p>
+            <a href="#proposta">Saiba mais <svg class="icon">
+                <use href="#i-arrow"/>
+              </svg>
+            </a>
+          </article>
+          <article class="emp-solution-card">
+            <div class="emp-solution-icon">
+              <svg class="icon">
+                <use href="#i-file"/>
+              </svg>
+            </div>
+            <span>05 / ORGANIZAÇÃO</span>
+            <h3>Iniciativas relacionadas à NR-1</h3>
+            <p>Possibilidades de levantamento de riscos, plano de ação e canais de relatos, conforme escopo técnico contratado.</p>
+            <a href="#nr1">Entenda a abordagem <svg class="icon">
+                <use href="#i-arrow"/>
+              </svg>
+            </a>
+          </article>
+          <article class="emp-solution-card">
+            <div class="emp-solution-icon">
+              <svg class="icon">
+                <use href="#i-chat"/>
+              </svg>
+            </div>
+            <span>06 / ROTINA</span>
+            <h3>Comunicação e ações educativas</h3>
+            <p>Palestras, acompanhamento e canais de orientação conforme o projeto empresarial.</p>
+            <a href="#proposta">Saiba mais <svg class="icon">
+                <use href="#i-arrow"/>
+              </svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================
+         06. NR-1 EXPLANATION - ACCURATE POSITIONING
+         ==================================================== -->
+    <section class="emp-section emp-nr" id="nr1">
+      <div class="container emp-nr__grid">
+        <div class="emp-nr__lead">
+          <span class="emp-eyebrow emp-eyebrow--light">SAÚDE MENTAL E GESTÃO</span>
+          <h2>NR-1: cuidado com pessoas também envolve <span>processos.</span></h2>
+          <p>A gestão de riscos ocupacionais inclui expressamente os fatores psicossociais relacionados ao trabalho. O caminho passa por identificar, avaliar e acompanhar riscos na organização.</p>
+          <a class="emp-btn emp-btn--outline" href="https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-1" target="_blank" rel="noopener noreferrer">Consultar a NR-1 oficial <svg class="icon">
+              <use href="#i-arrow"/>
+            </svg>
+          </a>
+        </div>
+        <div class="emp-nr__steps">
+          <div>
+            <span>01</span>
+            <div>
+              <h3>Identificar</h3>
+              <p>Mapear fatores de risco psicossociais relacionados à organização do trabalho.</p>
+            </div>
+          </div>
+          <div>
+            <span>02</span>
+            <div>
+              <h3>Planejar</h3>
+              <p>Definir medidas de prevenção e responsabilidades adequadas ao cenário identificado.</p>
+            </div>
+          </div>
+          <div><span>03</span><div><h3>Acompanhar</h3><p>Revisar ações e integrar a gestão de riscos à rotina da empresa.</p></div></div>
+          <div class="emp-nr__note">
+            <svg class="icon">
+              <use href="#i-shield"/>
+            </svg>
+            <p>
+              <strong>Importante:</strong> a contratação de benefícios, isoladamente, não garante conformidade com a NR-1. As obrigações exigem análise e gestão técnica específicas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================
+         07. HOW IT WORKS
+         ==================================================== -->
+    <section class="emp-section emp-steps" id="como-funciona">
+      <div class="container">
+        <div class="emp-section-header emp-section-header--center">
+          <span class="emp-eyebrow">SIMPLICIDADE NA PRÁTICA</span>
+          <h2>Da primeira conversa ao <span>plano de ação.</span>
+          </h2>
+          <p>A Fides entende o momento da sua empresa antes de apresentar soluções.</p>
+        </div>
+        <div class="emp-steps__grid">
+          <article>
+            <span class="emp-step-number">01</span>
+            <h3>Conte sobre a equipe</h3>
+            <p>Entendemos porte, desafios, benefícios atuais e prioridades.</p>
+          </article>
+          <article>
+            <span class="emp-step-number">02</span>
+            <h3>Receba uma proposta</h3>
+            <p>Apresentamos opções modulares e condições para avaliação.</p>
+          </article>
+          <article>
+            <span class="emp-step-number">03</span>
+            <h3>Planeje a implementação</h3>
+            <p>Alinhamos etapas, orientações e formas de acesso aos serviços contratados.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================
+         08. FINANCIAL IMPACT CALCULATOR
+         ==================================================== -->
+    <section class="emp-section emp-calculator" id="simulador">
+      <div class="container">
+        <div class="emp-section-header emp-section-header--split">
+          <div>
+            <span class="emp-eyebrow">CALCULADORA DE IMPACTO</span>
+            <h2>Quanto a rotatividade pode estar <span>custando à sua empresa?</span>
+            </h2>
+          </div>
+          <p>Simule, com dados do seu negócio, custos anuais com benefícios e desligamentos. O resultado é uma estimativa hipotética e não uma promessa de economia.</p>
+        </div>
+
+        <div class="emp-calculator__grid">
+          <!-- INPUTS -->
+          <form class="emp-calc-form" id="emp-calc-form" novalidate>
+            <div class="emp-panel-heading">
+              <span class="emp-panel-heading__icon">
+                <svg class="icon">
+                  <use href="#i-chart"/>
+                </svg>
+              </span>
+              <div>
+                <h3>Dados da sua empresa</h3>
+                <p>Preencha os valores para montar seu cenário.</p>
+              </div>
+            </div>
+            <div class="emp-form-grid">
+              <div class="emp-field">
+                <label for="calc-employees">Número de colaboradores</label>
+                <input id="calc-employees" name="employees" type="number" min="1" max="100000" step="1" value="40" required>
+                <small>Equipe atual</small>
+              </div>
+              <div class="emp-field">
+                <label for="calc-benefits">Benefícios atuais (R$/mês)</label>
+                <input id="calc-benefits" name="benefits" type="number" inputmode="decimal" min="0" max="1000000000" step="0.01" value="4800" required>
+                <small>Custo mensal total da empresa</small>
+              </div>
+              <div class="emp-field">
+                <label for="calc-turnover">Turnover anual (%)</label>
+                <input id="calc-turnover" name="turnover" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="20" required>
+                <small>Percentual de saídas por ano</small>
+              </div>
+              <div class="emp-field">
+                <label for="calc-salary">Salário médio (R$)</label>
+                <input id="calc-salary" name="salary" type="number" inputmode="decimal" min="0" max="100000000" step="0.01" value="3200" required>
+                <small>Base para o custo de reposição</small>
+              </div>
+              <div class="emp-field">
+                <label for="calc-multiplier">Custo por substituição</label>
+                <select id="calc-multiplier" name="multiplier">
+                  <option value="0.5">0,5 salário médio</option>
+                  <option value="1" selected>1 salário médio</option>
+                  <option value="1.5">1,5 salário médio</option>
+                  <option value="2">2 salários médios</option>
+                  <option value="3">3 salários médios</option>
+                </select>
+                <small>Premissa de recrutamento e adaptação</small>
+              </div>
+              <div class="emp-field">
+                <label for="calc-reduction">Redução hipotética do turnover</label>
+                <select id="calc-reduction" name="reduction">
+                  <option value="0.1">10%</option>
+                  <option value="0.2" selected>20%</option>
+                  <option value="0.3">30%</option>
+                  <option value="0.4">40%</option>
+                </select>
+                <small>Apenas um cenário, não uma garantia</small>
+              </div>
+            </div>
+            <button class="emp-btn emp-btn--dark emp-calc-submit" type="submit">Calcular impacto <svg class="icon">
+                <use href="#i-arrow"/>
+              </svg>
+            </button>
+            <p class="emp-calculator__disclaimer">
+              <svg class="icon">
+                <use href="#i-file"/>
+              </svg> Premissas editáveis, sem relação causal comprovada com a contratação de um benefício.</p>
+          </form>
+
+          <!-- OUTPUT -->
+          <div class="emp-calc-results" aria-live="polite" aria-atomic="true">
+            <span class="emp-calc-results__eyebrow">PROJEÇÃO ANUAL / CENÁRIO</span>
+            <p class="emp-calc-results__label">Possível economia hipotética*</p>
+            <output class="emp-calc-results__main" id="result-savings">R$ 0,00</output>
+            <p class="emp-calc-results__hint" id="result-description">Preencha ou ajuste os campos e clique em calcular.</p>
+            <div class="emp-calc-results__divider"></div>
+            <div class="emp-calc-results__metrics">
+              <div><span>Benefícios / ano</span><strong id="result-benefits">R$ 0,00</strong></div>
+              <div><span>Saídas estimadas / ano</span><strong id="result-turnover">0</strong></div>
+              <div><span>Custo estimado do turnover</span><strong id="result-turnover-cost">R$ 0,00</strong></div>
+              <div><span>Custo anual total estimado</span><strong id="result-total">R$ 0,00</strong></div>
+            </div>
+            <div class="emp-mini-chart" aria-label="Comparativo de custo anual atual e hipotético">
+              <div class="emp-mini-chart__title">Comparativo de cenário</div>
+              <div class="emp-mini-chart__row">
+                <span>Atual estimado</span>
+                <div class="emp-mini-chart__track">
+                  <i id="bar-current" style="width:100%">
+                  </i>
+                </div>
+                <strong id="result-current-short">R$ 0</strong>
+              </div>
+              <div class="emp-mini-chart__row">
+                <span>Após a redução hipotética</span>
+                <div class="emp-mini-chart__track">
+                  <i class="emp-mini-chart__future" id="bar-future" style="width:100%">
+                  </i>
+                </div>
+                <strong id="result-future-short">R$ 0</strong>
+              </div>
+            </div>
+            <a class="emp-btn emp-btn--mint emp-calc-results__cta" href="#proposta">Solicitar proposta com esse cenário <svg class="icon">
+                <use href="#i-arrow"/>
+              </svg>
+            </a>
+            <p class="emp-calc-results__foot">* A projeção é ilustrativa: depende das premissas e não representa economia garantida ou resultado atribuível à Fides.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================
+         09. FORMULÁRIO EMPRESARIAL - ENVIO POR E-MAIL (PHP)
+         ==================================================== -->
+    <section class="emp-section emp-lead" id="proposta">
+      <div class="container emp-lead__grid">
+        <div class="emp-lead__intro">
+          <span class="emp-eyebrow">VAMOS CONVERSAR?</span>
+          <h2>Uma boa proposta começa entendendo <span>a sua equipe.</span></h2>
+          <p>Conte um pouco sobre sua empresa e envie a solicitação. Nossa equipe comercial receberá os dados e poderá apresentar uma proposta personalizada.</p>
+          <div class="emp-lead__promise"><svg class="icon"><use href="#i-check"/></svg><span>Atendimento personalizado</span></div>
+          <div class="emp-lead__promise">
+            <svg class="icon">
+              <use href="#i-check"/>
+            </svg>
+            <span>Proposta conforme os módulos escolhidos</span>
+          </div>
+          <div class="emp-lead__promise"><svg class="icon"><use href="#i-check"/></svg><span>Sem compromisso na conversa inicial</span></div>
+          <div class="emp-lead__help">
+            <span class="emp-lead__help-icon">
+              <svg class="icon">
+                <use href="#i-whatsapp"/>
+              </svg>
+            </span>
+            <span>
+              <strong>Prefere falar diretamente?</strong>
+              <a href="https://wa.me/5511917738000?text=Ol%C3%A1%2C%20quero%20uma%20proposta%20empresarial%20da%20Fides." target="_blank" rel="noopener noreferrer">Abrir o WhatsApp da Fides <svg class="icon">
+                  <use href="#i-arrow"/>
+                </svg>
+              </a>
+            </span>
+          </div>
+        </div>
+
+        <form class="emp-lead-form" id="emp-lead-form" action="enviar-proposta.php" method="post" accept-charset="UTF-8">
+          <!-- Proteção antispam: o visitante deve deixar este campo invisível vazio. -->
+          <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;">
+            <label for="lead-website">Deixe este campo vazio</label>
+            <input id="lead-website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="emp-lead-form__heading">
+            <span class="emp-form-kicker">FORMULÁRIO EMPRESARIAL</span>
+            <h3>Solicite sua proposta</h3>
+            <p>Os campos com * são obrigatórios.</p>
+          </div>
+          <div class="emp-form-grid">
+            <div class="emp-field">
+              <label for="lead-company">Nome da empresa *</label>
+              <input id="lead-company" name="company" type="text" autocomplete="organization" placeholder="Nome da empresa" maxlength="100" required>
+            </div>
+            <div class="emp-field">
+              <label for="lead-cnpj">CNPJ *</label>
+              <input id="lead-cnpj" name="cnpj" type="text" inputmode="text" maxlength="18" placeholder="00.000.000/0000-00" required>
+            </div>
+            <div class="emp-field">
+              <label for="lead-headcount">Número de colaboradores *</label>
+              <input id="lead-headcount" name="headcount" type="number" min="1" max="100000" placeholder="Ex.: 25" required>
+            </div>
+            <div class="emp-field">
+              <label for="lead-name">Responsável pelo contato *</label>
+              <input id="lead-name" name="contact" type="text" autocomplete="name" maxlength="100" placeholder="Seu nome" required>
+            </div>
+            <div class="emp-field">
+              <label for="lead-role">Cargo *</label>
+              <input id="lead-role" name="role" type="text" maxlength="80" placeholder="RH, Diretoria, Sócio..." required>
+            </div>
+            <div class="emp-field">
+              <label for="lead-segment">Segmento</label>
+              <input id="lead-segment" name="segment" type="text" maxlength="100" placeholder="Comércio, Serviços, Indústria...">
+            </div>
+            <div class="emp-field">
+              <label for="lead-email">E-mail corporativo *</label>
+              <input id="lead-email" name="email" type="email" autocomplete="email" maxlength="120" placeholder="contato@empresa.com.br" required>
+            </div>
+            <div class="emp-field">
+              <label for="lead-phone">Telefone / WhatsApp *</label>
+              <input id="lead-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="(11) 99999-9999" required>
+            </div>
+            <div class="emp-field emp-field--full">
+              <label for="lead-benefits">Benefícios atuais (opcional)</label>
+              <textarea id="lead-benefits" name="currentBenefits" rows="2" maxlength="300" placeholder="Quais benefícios vocês oferecem hoje?">
+              </textarea>
+            </div>
+            <div class="emp-field emp-field--full">
+              <label for="lead-goal">O que sua empresa quer melhorar? (opcional)</label>
+              <textarea id="lead-goal" name="goal" rows="2" maxlength="300" placeholder="Conte os principais desafios da equipe...">
+              </textarea>
+            </div>
+            <div class="emp-field emp-field--full">
+              <label for="lead-contact-method">Prefere ser contatado por *</label>
+              <select id="lead-contact-method" name="method" required>
+                <option value="WhatsApp">WhatsApp</option>
+                <option value="Telefone">Telefone</option>
+                <option value="E-mail">E-mail</option>
+              </select>
+            </div>
+          </div>
+          <label class="emp-consent">
+            <input id="lead-consent" name="consent" type="checkbox" required>
+            <span>Autorizo o envio das informações deste formulário à equipe comercial da Fides para contato sobre minha solicitação de proposta. Consulte a <a href="https://fidesbeneficios.com.br/privacidade.html" target="_blank" rel="noopener noreferrer">Política de Privacidade</a>. *</span>
+          </label>
+          <p class="emp-form-error" id="lead-form-error" role="alert" hidden></p>
+          <p class="alert alert-success mt-3" id="lead-form-success" role="status" hidden></p>
+          <button class="emp-btn emp-btn--dark emp-lead-form__submit" type="submit">Enviar solicitação por e-mail <svg class="icon">
+              <use href="#i-arrow"/>
+            </svg>
+          </button>
+          <p class="emp-lead-form__note">
+            <svg class="icon">
+              <use href="#i-lock"/>
+            </svg> Sua solicitação será encaminhada à equipe Fides, conforme a Política de Privacidade.</p>
+          <noscript>
+            <p>Você também pode enviar a solicitação sem JavaScript. Se precisar, <a href="https://wa.me/5511917738000">fale diretamente com a Fides</a>.</p>
+          </noscript>
+        </form>
+      </div>
+    </section>
+
+    <!-- ====================================================
+         10. FAQ
+         ==================================================== -->
+    <section class="emp-section emp-faq" id="duvidas">
+      <div class="container emp-faq__grid">
+        <div class="emp-section-header">
+          <span class="emp-eyebrow">RESPOSTAS RÁPIDAS</span>
+          <h2>Algumas dúvidas <span>antes de decidir.</span>
+          </h2>
+          <p>O time da Fides pode detalhar o que faz sentido para seu negócio.</p>
+        </div>
+        <div class="emp-faq__items">
+          <details>
+            <summary>Minha empresa precisa ter muitos colaboradores?<svg class="icon">
+                <use href="#i-chevron"/>
+              </svg>
+            </summary>
+            <p>A página atual da Fides contempla empresas a partir de um colaborador. A disponibilidade dos serviços e as condições são avaliadas na proposta.</p>
+          </details>
+          <details>
+            <summary>Isso é um plano de saúde tradicional?<svg class="icon">
+                <use href="#i-chevron"/>
+              </svg>
+            </summary>
+            <p>Não necessariamente. A Fides oferece soluções de acesso a serviços de saúde e benefícios, conforme o produto contratado; não é correto equiparar todos eles a um plano de saúde regulamentado.</p>
+          </details>
+          <details>
+            <summary>Contratar os benefícios resolve a NR-1?<svg class="icon">
+                <use href="#i-chevron"/>
+              </svg>
+            </summary>
+            <p>Não. A NR-1 exige gerenciamento de riscos ocupacionais adequado à organização. Benefícios e apoio podem integrar a estratégia, mas não substituem a avaliação e as medidas técnicas necessárias.</p>
+          </details>
+          <details>
+            <summary>O valor da calculadora é uma economia garantida?<svg class="icon">
+                <use href="#i-chevron"/>
+              </svg>
+            </summary>
+            <p>Não. É um exercício com as premissas que você escolhe. Não indica resultado esperado da Fides nem promessa de redução de turnover.</p>
+          </details>
+          <details>
+            <summary>Como recebo uma proposta?<svg class="icon">
+                <use href="#i-chevron"/>
+              </svg>
+            </summary>
+            <p>Preencha o formulário e clique em “Enviar solicitação por e-mail”. A equipe comercial receberá as informações e poderá orientar os próximos passos.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================
+         11. FINAL CTA
+         ==================================================== -->
+    <section class="emp-final-cta">
+      <div class="container emp-final-cta__inner">
+        <div>
+          <span class="emp-eyebrow emp-eyebrow--light">CUIDAR DA EQUIPE É UMA ESCOLHA ESTRATÉGICA</span>
+          <h2>Seu próximo passo começa com uma conversa.</h2>
+          <p>Descubra quais módulos e serviços combinam com sua operação.</p>
+        </div>
+        <a class="emp-btn emp-btn--mint" href="#proposta">Montar minha proposta <svg class="icon">
+            <use href="#i-arrow"/>
+          </svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================
+       12. FOOTER
+       ====================================================== -->
+  <footer class="site-footer emp-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="Fides - voltar ao início">
+          <img class="brand-img" src="imagens/Logo-Fides-Beneficios-white(10).png" alt="Fides Benefícios" width="141" height="78">
+          <span class="brand-fallback" aria-hidden="true">
+            <strong>fides</strong>
+            <small>Benefícios</small>
+          </span>
+        </a>
+        <p>Benefícios, saúde e soluções de cuidado para pessoas e empresas.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Navegue</h3>
+        <a href="index.html">Para você</a>
+        <a href="#solucoes">Soluções corporativas</a>
+        <a href="#simulador">Simulador</a>
+      </div>
+      <div class="footer-links">
+        <h3>Outras frentes</h3>
+        <a href="empresas.html">Fides Empresas</a>
+        <a href="seguros.html">Fides Seguros</a>
+        <a href="https://fidesbeneficios.com.br/privacidade.html">Política de Privacidade</a>
+      </div>
+      <div class="footer-links">
+        <h3>Contato</h3>
+        <a href="https://wa.me/5511917738000" target="_blank" rel="noopener noreferrer">(11) 91773-8000</a>
+        <a href="https://instagram.com/fidesbeneficios/" target="_blank" rel="noopener noreferrer">@fidesbeneficios</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="copyright-year">2026</span> Fides Benefícios. Todos os direitos reservados.</span>
+      <span>Uma Fides para cada necessidade.</span>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp contact -->
+  <a class="floating-whats" href="https://wa.me/5511917738000?text=Ol%C3%A1%2C%20quero%20falar%20sobre%20solu%C3%A7%C3%B5es%20para%20empresas." target="_blank" rel="noopener noreferrer" aria-label="Falar com a Fides pelo WhatsApp">
+    <svg class="icon">
+      <use href="#i-whatsapp"/>
+    </svg>
+    <span>Falar com a Fides</span>
+  </a>
+  <button class="back-to-top" type="button" aria-label="Voltar ao topo" title="Voltar ao topo">
+    <svg class="icon">
+      <use href="#i-arrow-up"/>
+    </svg>
+  </button>
+
+  <!-- Shared site behavior (nav, scroll) and page-only behavior (calculator, form) -->
+  <script src="js/main.js" defer></script>
+  <script src="js/empresas.js" defer></script>
+</body>
+</html>
